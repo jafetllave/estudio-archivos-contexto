@@ -58,5 +58,10 @@ res = {"semilla": SEMILLA, "tamano_muestra": TAM, "kappa": round(k, 3), "acuerdo
        "kappa_todas_las_secciones": round(k_total, 3), "secciones_totales": len(filas),
        "pares_desacuerdo_frecuentes": [[f"{x} / {y}", n] for (x, y), n in
                                        Counter((x, y) for x, y in zip(a_lab, b_lab) if x != y).most_common(5)]}
-json.dump(res, open(os.path.join(DAT, "kappa.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+ruta_kappa = os.path.join(DAT, "kappa.json")
+if os.path.exists(ruta_kappa):  # conservar la auditoría manual si ya se hizo
+    previo = json.load(open(ruta_kappa, encoding="utf-8"))
+    if "auditoria_autor" in previo:
+        res["auditoria_autor"] = previo["auditoria_autor"]
+json.dump(res, open(ruta_kappa, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(json.dumps(res, ensure_ascii=False, indent=1))

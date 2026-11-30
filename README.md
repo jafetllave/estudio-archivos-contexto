@@ -18,6 +18,14 @@ Tubería de cinco etapas; cada una lee y escribe archivos en `datos/`:
 | Auditoría | `src/hoja_revision_kappa.py` | Hoja de desacuerdos que el autor audita manualmente |
 | 5. Analizador | `src/etapa4_5_clasificar_analizar.py` | Métricas RQ1–RQ3 y figuras |
 
+## Demo rápida (un repositorio, pocos segundos)
+
+```powershell
+python src/demo.py vercel/next.js
+```
+
+Detecta los archivos de contexto del repositorio y clasifica cada sección con los dos clasificadores.
+
 ## Cómo reproducir
 
 ```powershell
