@@ -1,7 +1,7 @@
 # Estudio empírico de archivos de contexto para agentes de IA (AGENTS.md, CLAUDE.md)
 
 Herramienta, datos y artículo del estudio
-**«¿Cómo instruyen los desarrolladores a los agentes de IA? Adopción, contenido y mantenimiento de AGENTS.md y CLAUDE.md en GitHub»**
+**"¿Cómo instruyen los desarrolladores a los agentes de IA? Adopción, contenido y mantenimiento de AGENTS.md y CLAUDE.md en GitHub"**
 (Construcción de Software, Laboratorio B, UNSA, 2026-B). Autor: Jafet Martin Llave Aguilar.
 
 ## Arquitectura
@@ -35,12 +35,12 @@ python articulo/construir_articulo.py
 
 ## Datos (`datos/`)
 
-- `repos.json` — muestra de 500 repositorios (fecha de consulta: 2026-11-25).
-- `archivos.json` — archivos de contexto detectados con su contenido.
-- `historial.json`, `historial_resumen.csv` — commits de cada archivo.
-- `secciones.csv` — secciones clasificadas por el clasificador de títulos.
-- `muestra_kappa.csv` — muestra de 100 secciones (semilla 42) con las etiquetas de ambos clasificadores.
-- `kappa.json` — acuerdo entre clasificadores y resultado de la auditoría manual.
-- `resultados.json` — todas las cifras que usa el artículo.
+- `repos.json` - muestra de 500 repositorios (fecha de consulta: 2026-11-25).
+- `archivos.json` - archivos de contexto detectados con su contenido.
+- `historial.json`, `historial_resumen.csv` - commits de cada archivo.
+- `secciones.csv` - secciones clasificadas por el clasificador de títulos.
+- `muestra_kappa.csv` - muestra de 100 secciones (semilla 42) con las etiquetas de ambos clasificadores.
+- `kappa.json` - acuerdo entre clasificadores y resultado de la auditoría manual.
+- `resultados.json` - todas las cifras que usa el artículo.
 
 `REVISION_KAPPA_desacuerdos.xlsx` contiene los desacuerdos y la etiqueta final elegida por el autor.
