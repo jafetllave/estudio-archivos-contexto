@@ -1,0 +1,4502 @@
+[
+ {
+  "repo": "codecrafters-io/build-your-own-x",
+  "estrellas": 565529,
+  "lenguaje": "Markdown",
+  "rama": "master",
+  "creado": "2018-05-09T12:03:18Z",
+  "ultimo_push": "2026-11-19T05:32:02Z",
+  "tamano_kb": 1182
+ },
+ {
+  "repo": "sindresorhus/awesome",
+  "estrellas": 542793,
+  "lenguaje": "Ninguno",
+  "rama": "main",
+  "creado": "2014-07-11T13:42:37Z",
+  "ultimo_push": "2026-09-02T02:10:47Z",
+  "tamano_kb": 1566
+ },
+ {
+  "repo": "public-apis/public-apis",
+  "estrellas": 501431,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2016-03-20T23:49:42Z",
+  "ultimo_push": "2026-11-22T19:57:21Z",
+  "tamano_kb": 19864
+ },
+ {
+  "repo": "morluto/rea",
+  "estrellas": 478375,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2026-04-14T00:51:32Z",
+  "ultimo_push": "2026-11-25T21:42:12Z",
+  "tamano_kb": 229288
+ },
+ {
+  "repo": "freeCodeCamp/freeCodeCamp",
+  "estrellas": 459629,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2014-12-24T17:49:19Z",
+  "ultimo_push": "2026-11-25T20:11:33Z",
+  "tamano_kb": 586370
+ },
+ {
+  "repo": "EbookFoundation/free-programming-books",
+  "estrellas": 402286,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2013-10-11T06:50:37Z",
+  "ultimo_push": "2026-11-25T16:23:45Z",
+  "tamano_kb": 22340
+ },
+ {
+  "repo": "openclaw/openclaw",
+  "estrellas": 395208,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2025-11-24T10:16:47Z",
+  "ultimo_push": "2026-11-25T22:21:04Z",
+  "tamano_kb": 17650448
+ },
+ {
+  "repo": "donnemartin/system-design-primer",
+  "estrellas": 379237,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2017-02-26T16:15:28Z",
+  "ultimo_push": "2026-09-15T01:10:09Z",
+  "tamano_kb": 11273
+ },
+ {
+  "repo": "nilbuild/developer-roadmap",
+  "estrellas": 372774,
+  "lenguaje": "TypeScript",
+  "rama": "master",
+  "creado": "2017-03-15T13:45:52Z",
+  "ultimo_push": "2026-11-25T19:33:04Z",
+  "tamano_kb": 365454
+ },
+ {
+  "repo": "jwasham/coding-interview-university",
+  "estrellas": 365063,
+  "lenguaje": "Ninguno",
+  "rama": "main",
+  "creado": "2016-06-06T02:34:12Z",
+  "ultimo_push": "2026-11-07T16:03:02Z",
+  "tamano_kb": 24629
+ },
+ {
+  "repo": "awesome-selfhosted/awesome-selfhosted",
+  "estrellas": 340464,
+  "lenguaje": "Ninguno",
+  "rama": "master",
+  "creado": "2015-06-01T02:33:17Z",
+  "ultimo_push": "2026-11-25T21:13:27Z",
+  "tamano_kb": 17412
+ },
+ {
+  "repo": "vinta/awesome-python",
+  "estrellas": 337136,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2014-06-27T21:00:06Z",
+  "ultimo_push": "2026-11-17T10:02:01Z",
+  "tamano_kb": 7138
+ },
+ {
+  "repo": "mattpocock/skills",
+  "estrellas": 332835,
+  "lenguaje": "Shell",
+  "rama": "main",
+  "creado": "2026-02-03T11:15:53Z",
+  "ultimo_push": "2026-11-25T12:09:27Z",
+  "tamano_kb": 2453
+ },
+ {
+  "repo": "obra/superpowers",
+  "estrellas": 326549,
+  "lenguaje": "Shell",
+  "rama": "main",
+  "creado": "2025-10-09T19:45:18Z",
+  "ultimo_push": "2026-11-24T23:59:04Z",
+  "tamano_kb": 8225
+ },
+ {
+  "repo": "affaan-m/ECC",
+  "estrellas": 310687,
+  "lenguaje": "JavaScript",
+  "rama": "main",
+  "creado": "2026-01-18T00:51:51Z",
+  "ultimo_push": "2026-11-23T04:55:48Z",
+  "tamano_kb": 64285
+ },
+ {
+  "repo": "practical-tutorials/project-based-learning",
+  "estrellas": 290488,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2017-04-12T05:07:46Z",
+  "ultimo_push": "2026-11-23T06:41:02Z",
+  "tamano_kb": 475
+ },
+ {
+  "repo": "deepseek-ai/deepseek-harness",
+  "estrellas": 287026,
+  "lenguaje": "TypeScript",
+  "rama": "master",
+  "creado": "2026-08-13T11:56:32Z",
+  "ultimo_push": "2026-11-22T11:00:05Z",
+  "tamano_kb": 424393
+ },
+ {
+  "repo": "NousResearch/hermes-agent",
+  "estrellas": 266094,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2025-07-22T22:22:28Z",
+  "ultimo_push": "2026-11-25T22:20:19Z",
+  "tamano_kb": 1554199
+ },
+ {
+  "repo": "torvalds/linux",
+  "estrellas": 256739,
+  "lenguaje": "C",
+  "rama": "master",
+  "creado": "2011-09-04T22:48:12Z",
+  "ultimo_push": "2026-11-25T03:05:42Z",
+  "tamano_kb": 6479709
+ },
+ {
+  "repo": "react/react",
+  "estrellas": 252963,
+  "lenguaje": "JavaScript",
+  "rama": "main",
+  "creado": "2013-05-24T16:15:54Z",
+  "ultimo_push": "2026-11-25T21:50:28Z",
+  "tamano_kb": 1157538
+ },
+ {
+  "repo": "anomalyco/opencode",
+  "estrellas": 229176,
+  "lenguaje": "TypeScript",
+  "rama": "dev",
+  "creado": "2025-04-30T20:08:00Z",
+  "ultimo_push": "2026-11-25T22:06:15Z",
+  "tamano_kb": 764701
+ },
+ {
+  "repo": "TheAlgorithms/Python",
+  "estrellas": 226466,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2016-07-16T09:44:01Z",
+  "ultimo_push": "2026-11-13T04:28:36Z",
+  "tamano_kb": 18385
+ },
+ {
+  "repo": "n8n-io/n8n",
+  "estrellas": 212129,
+  "lenguaje": "TypeScript",
+  "rama": "master",
+  "creado": "2019-06-22T09:24:21Z",
+  "ultimo_push": "2026-11-25T22:18:13Z",
+  "tamano_kb": 894493
+ },
+ {
+  "repo": "ossu/computer-science",
+  "estrellas": 211562,
+  "lenguaje": "HTML",
+  "rama": "master",
+  "creado": "2014-05-04T00:18:39Z",
+  "ultimo_push": "2026-11-09T06:27:27Z",
+  "tamano_kb": 1795
+ },
+ {
+  "repo": "yt-dlp/yt-dlp",
+  "estrellas": 210707,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2020-10-26T04:22:55Z",
+  "ultimo_push": "2026-11-24T18:07:09Z",
+  "tamano_kb": 65337
+ },
+ {
+  "repo": "firecrawl/firecrawl",
+  "estrellas": 209963,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2024-04-15T21:02:29Z",
+  "ultimo_push": "2026-11-25T21:58:11Z",
+  "tamano_kb": 194797
+ },
+ {
+  "repo": "DigitalPlatDev/FreeDomain",
+  "estrellas": 209252,
+  "lenguaje": "Markdown",
+  "rama": "main",
+  "creado": "2024-05-30T13:23:00Z",
+  "ultimo_push": "2026-08-12T10:36:46Z",
+  "tamano_kb": 1144
+ },
+ {
+  "repo": "tensorflow/tensorflow",
+  "estrellas": 201824,
+  "lenguaje": "C++",
+  "rama": "master",
+  "creado": "2015-11-07T01:19:20Z",
+  "ultimo_push": "2026-11-25T22:17:04Z",
+  "tamano_kb": 1452471
+ },
+ {
+  "repo": "massgravel/Microsoft-Activation-Scripts",
+  "estrellas": 200953,
+  "lenguaje": "Batchfile",
+  "rama": "master",
+  "creado": "2020-01-12T23:03:34Z",
+  "ultimo_push": "2026-11-11T14:30:12Z",
+  "tamano_kb": 13825
+ },
+ {
+  "repo": "anthropics/skills",
+  "estrellas": 200484,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2025-09-22T15:53:31Z",
+  "ultimo_push": "2026-11-16T14:22:50Z",
+  "tamano_kb": 5542
+ },
+ {
+  "repo": "DietrichGebert/ponytail",
+  "estrellas": 198673,
+  "lenguaje": "JavaScript",
+  "rama": "main",
+  "creado": "2026-06-12T00:52:37Z",
+  "ultimo_push": "2026-11-22T02:31:58Z",
+  "tamano_kb": 13139
+ },
+ {
+  "repo": "microsoft/markitdown",
+  "estrellas": 198455,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2024-11-13T19:56:40Z",
+  "ultimo_push": "2026-11-07T00:14:01Z",
+  "tamano_kb": 6015
+ },
+ {
+  "repo": "trekhleb/javascript-algorithms",
+  "estrellas": 196770,
+  "lenguaje": "JavaScript",
+  "rama": "master",
+  "creado": "2018-03-24T07:47:04Z",
+  "ultimo_push": "2026-07-26T02:43:08Z",
+  "tamano_kb": 14964
+ },
+ {
+  "repo": "avelino/awesome-go",
+  "estrellas": 195970,
+  "lenguaje": "Go",
+  "rama": "main",
+  "creado": "2014-07-06T13:42:15Z",
+  "ultimo_push": "2026-11-25T11:48:34Z",
+  "tamano_kb": 13042
+ },
+ {
+  "repo": "microsoft/vscode",
+  "estrellas": 195783,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2015-09-03T20:23:38Z",
+  "ultimo_push": "2026-11-25T22:22:33Z",
+  "tamano_kb": 1800859
+ },
+ {
+  "repo": "ultraworkers/claw-code",
+  "estrellas": 194720,
+  "lenguaje": "Rust",
+  "rama": "main",
+  "creado": "2026-03-31T08:58:08Z",
+  "ultimo_push": "2026-11-24T20:01:24Z",
+  "tamano_kb": 26729
+ },
+ {
+  "repo": "521xueweihan/HelloGitHub",
+  "estrellas": 191247,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2016-05-04T06:24:11Z",
+  "ultimo_push": "2026-10-31T18:08:05Z",
+  "tamano_kb": 12768
+ },
+ {
+  "repo": "ohmyzsh/ohmyzsh",
+  "estrellas": 190884,
+  "lenguaje": "Shell",
+  "rama": "master",
+  "creado": "2009-08-28T18:15:37Z",
+  "ultimo_push": "2026-11-25T14:15:07Z",
+  "tamano_kb": 14533
+ },
+ {
+  "repo": "Significant-Gravitas/AutoGPT",
+  "estrellas": 188189,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2023-03-16T09:21:07Z",
+  "ultimo_push": "2026-11-25T22:18:24Z",
+  "tamano_kb": 687366
+ },
+ {
+  "repo": "ollama/ollama",
+  "estrellas": 188124,
+  "lenguaje": "Go",
+  "rama": "main",
+  "creado": "2023-06-26T19:39:32Z",
+  "ultimo_push": "2026-11-25T16:56:03Z",
+  "tamano_kb": 98318
+ },
+ {
+  "repo": "jackfrued/Python-100-Days",
+  "estrellas": 188021,
+  "lenguaje": "Jupyter Notebook",
+  "rama": "master",
+  "creado": "2018-03-01T16:05:52Z",
+  "ultimo_push": "2026-07-29T15:18:29Z",
+  "tamano_kb": 405586
+ },
+ {
+  "repo": "CyC2018/CS-Notes",
+  "estrellas": 186591,
+  "lenguaje": "JavaScript",
+  "rama": "master",
+  "creado": "2018-02-13T14:56:24Z",
+  "ultimo_push": "2026-11-23T06:22:57Z",
+  "tamano_kb": 260173
+ },
+ {
+  "repo": "getify/You-Dont-Know-JS",
+  "estrellas": 184856,
+  "lenguaje": "Ninguno",
+  "rama": "2nd-ed",
+  "creado": "2013-11-16T02:37:24Z",
+  "ultimo_push": "2026-10-31T16:14:40Z",
+  "tamano_kb": 15294
+ },
+ {
+  "repo": "flutter/flutter",
+  "estrellas": 181503,
+  "lenguaje": "Dart",
+  "rama": "master",
+  "creado": "2015-03-06T22:54:58Z",
+  "ultimo_push": "2026-11-25T22:00:25Z",
+  "tamano_kb": 473171
+ },
+ {
+  "repo": "f/prompts.chat",
+  "estrellas": 178513,
+  "lenguaje": "MDX",
+  "rama": "main",
+  "creado": "2022-12-05T13:54:13Z",
+  "ultimo_push": "2026-11-25T08:21:50Z",
+  "tamano_kb": 1014887
+ },
+ {
+  "repo": "github/gitignore",
+  "estrellas": 176460,
+  "lenguaje": "Ninguno",
+  "rama": "main",
+  "creado": "2010-11-08T20:17:14Z",
+  "ultimo_push": "2026-11-24T22:37:32Z",
+  "tamano_kb": 3284
+ },
+ {
+  "repo": "twbs/bootstrap",
+  "estrellas": 175134,
+  "lenguaje": "JavaScript",
+  "rama": "main",
+  "creado": "2011-07-29T21:19:00Z",
+  "ultimo_push": "2026-11-25T19:03:34Z",
+  "tamano_kb": 332959
+ },
+ {
+  "repo": "msitarzewski/agency-agents",
+  "estrellas": 170251,
+  "lenguaje": "Shell",
+  "rama": "main",
+  "creado": "2025-10-13T12:12:29Z",
+  "ultimo_push": "2026-11-09T00:27:04Z",
+  "tamano_kb": 5343
+ },
+ {
+  "repo": "huggingface/transformers",
+  "estrellas": 169322,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2018-10-29T13:56:00Z",
+  "ultimo_push": "2026-11-25T22:08:57Z",
+  "tamano_kb": 579440
+ },
+ {
+  "repo": "langgenius/dify",
+  "estrellas": 161900,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2023-04-12T07:40:24Z",
+  "ultimo_push": "2026-11-25T16:46:50Z",
+  "tamano_kb": 745388
+ },
+ {
+  "repo": "clash-verge-rev/clash-verge-rev",
+  "estrellas": 160692,
+  "lenguaje": "TypeScript",
+  "rama": "dev",
+  "creado": "2023-11-21T18:24:03Z",
+  "ultimo_push": "2026-11-25T16:20:49Z",
+  "tamano_kb": 91018
+ },
+ {
+  "repo": "Snailclimb/JavaGuide",
+  "estrellas": 159681,
+  "lenguaje": "JavaScript",
+  "rama": "main",
+  "creado": "2018-05-07T13:27:00Z",
+  "ultimo_push": "2026-10-25T11:47:10Z",
+  "tamano_kb": 183539
+ },
+ {
+  "repo": "open-webui/open-webui",
+  "estrellas": 159555,
+  "lenguaje": "Svelte",
+  "rama": "main",
+  "creado": "2023-10-06T22:08:27Z",
+  "ultimo_push": "2026-11-25T22:05:05Z",
+  "tamano_kb": 691427
+ },
+ {
+  "repo": "farion1231/cc-switch",
+  "estrellas": 157155,
+  "lenguaje": "Rust",
+  "rama": "main",
+  "creado": "2025-08-04T14:16:16Z",
+  "ultimo_push": "2026-11-25T13:09:02Z",
+  "tamano_kb": 123440
+ },
+ {
+  "repo": "anthropics/claude-code",
+  "estrellas": 157072,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2025-02-22T17:41:21Z",
+  "ultimo_push": "2026-11-25T20:43:41Z",
+  "tamano_kb": 37165
+ },
+ {
+  "repo": "langflow-ai/langflow",
+  "estrellas": 156943,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2023-02-08T22:28:03Z",
+  "ultimo_push": "2026-11-25T21:13:44Z",
+  "tamano_kb": 1760768
+ },
+ {
+  "repo": "Genymobile/scrcpy",
+  "estrellas": 155716,
+  "lenguaje": "C",
+  "rama": "master",
+  "creado": "2017-11-21T18:00:27Z",
+  "ultimo_push": "2026-11-24T20:51:39Z",
+  "tamano_kb": 9387
+ },
+ {
+  "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "estrellas": 154176,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2025-11-30T11:36:31Z",
+  "ultimo_push": "2026-11-25T22:08:31Z",
+  "tamano_kb": 9078
+ },
+ {
+  "repo": "Graphify-Labs/graphify",
+  "estrellas": 153349,
+  "lenguaje": "Python",
+  "rama": "v8",
+  "creado": "2026-04-03T15:49:07Z",
+  "ultimo_push": "2026-11-25T13:52:46Z",
+  "tamano_kb": 37014
+ },
+ {
+  "repo": "github/spec-kit",
+  "estrellas": 151372,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2025-08-21T22:54:31Z",
+  "ultimo_push": "2026-11-25T19:16:59Z",
+  "tamano_kb": 24443
+ },
+ {
+  "repo": "langchain-ai/langchain",
+  "estrellas": 149992,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2022-10-17T02:58:36Z",
+  "ultimo_push": "2026-11-25T21:52:39Z",
+  "tamano_kb": 642353
+ },
+ {
+  "repo": "Comfy-Org/ComfyUI",
+  "estrellas": 148607,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2023-01-17T03:15:56Z",
+  "ultimo_push": "2026-11-25T22:21:00Z",
+  "tamano_kb": 109302
+ },
+ {
+  "repo": "Shubhamsaboo/awesome-llm-apps",
+  "estrellas": 145700,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2024-04-29T05:30:25Z",
+  "ultimo_push": "2026-11-18T05:25:32Z",
+  "tamano_kb": 222305
+ },
+ {
+  "repo": "harry0703/MoneyPrinterTurbo",
+  "estrellas": 145684,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2024-03-11T02:57:34Z",
+  "ultimo_push": "2026-11-25T08:37:28Z",
+  "tamano_kb": 542335
+ },
+ {
+  "repo": "x1xhlol/system-prompts-and-models-of-ai-tools",
+  "estrellas": 144861,
+  "lenguaje": "Ninguno",
+  "rama": "main",
+  "creado": "2025-03-05T16:38:29Z",
+  "ultimo_push": "2026-10-12T15:19:01Z",
+  "tamano_kb": 1725
+ },
+ {
+  "repo": "iptv-org/iptv",
+  "estrellas": 144714,
+  "lenguaje": "TypeScript",
+  "rama": "master",
+  "creado": "2018-11-14T22:00:57Z",
+  "ultimo_push": "2026-11-25T22:08:27Z",
+  "tamano_kb": 1437605
+ },
+ {
+  "repo": "vercel/next.js",
+  "estrellas": 143720,
+  "lenguaje": "JavaScript",
+  "rama": "canary",
+  "creado": "2016-10-05T23:32:51Z",
+  "ultimo_push": "2026-11-25T21:56:13Z",
+  "tamano_kb": 2652828
+ },
+ {
+  "repo": "yangshun/tech-interview-handbook",
+  "estrellas": 143673,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2016-07-05T05:00:48Z",
+  "ultimo_push": "2026-08-07T12:06:42Z",
+  "tamano_kb": 33702
+ },
+ {
+  "repo": "ripienaar/free-for-dev",
+  "estrellas": 143663,
+  "lenguaje": "HTML",
+  "rama": "master",
+  "creado": "2015-03-18T21:06:26Z",
+  "ultimo_push": "2026-11-25T21:18:35Z",
+  "tamano_kb": 11666
+ },
+ {
+  "repo": "garrytan/gstack",
+  "estrellas": 142651,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2026-03-11T21:22:45Z",
+  "ultimo_push": "2026-11-25T22:20:42Z",
+  "tamano_kb": 286316
+ },
+ {
+  "repo": "ytdl-org/youtube-dl",
+  "estrellas": 141656,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2010-10-31T14:35:07Z",
+  "ultimo_push": "2026-11-06T02:12:14Z",
+  "tamano_kb": 65532
+ },
+ {
+  "repo": "microsoft/PowerToys",
+  "estrellas": 141392,
+  "lenguaje": "C",
+  "rama": "main",
+  "creado": "2019-05-01T17:44:02Z",
+  "ultimo_push": "2026-11-25T22:08:03Z",
+  "tamano_kb": 599113
+ },
+ {
+  "repo": "golang/go",
+  "estrellas": 140120,
+  "lenguaje": "Go",
+  "rama": "master",
+  "creado": "2014-08-19T04:33:40Z",
+  "ultimo_push": "2026-11-25T21:46:08Z",
+  "tamano_kb": 479317
+ },
+ {
+  "repo": "stablyai/orca",
+  "estrellas": 137871,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2026-03-17T03:28:57Z",
+  "ultimo_push": "2026-11-25T22:22:38Z",
+  "tamano_kb": 3547078
+ },
+ {
+  "repo": "openai/codex",
+  "estrellas": 136446,
+  "lenguaje": "Rust",
+  "rama": "main",
+  "creado": "2025-04-13T05:37:54Z",
+  "ultimo_push": "2026-11-25T19:46:24Z",
+  "tamano_kb": 778074
+ },
+ {
+  "repo": "excalidraw/excalidraw",
+  "estrellas": 136302,
+  "lenguaje": "TypeScript",
+  "rama": "master",
+  "creado": "2020-01-02T01:04:43Z",
+  "ultimo_push": "2026-11-25T21:59:59Z",
+  "tamano_kb": 109052
+ },
+ {
+  "repo": "ggml-org/llama.cpp",
+  "estrellas": 136266,
+  "lenguaje": "C++",
+  "rama": "master",
+  "creado": "2023-03-10T18:58:00Z",
+  "ultimo_push": "2026-11-25T22:14:32Z",
+  "tamano_kb": 519010
+ },
+ {
+  "repo": "labuladong/fucking-algorithm",
+  "estrellas": 136098,
+  "lenguaje": "Markdown",
+  "rama": "master",
+  "creado": "2020-02-19T09:01:23Z",
+  "ultimo_push": "2026-10-18T11:43:51Z",
+  "tamano_kb": 125948
+ },
+ {
+  "repo": "krahets/hello-algo",
+  "estrellas": 132722,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2022-11-04T11:08:34Z",
+  "ultimo_push": "2026-11-25T18:12:08Z",
+  "tamano_kb": 1016563
+ },
+ {
+  "repo": "rustdesk/rustdesk",
+  "estrellas": 131465,
+  "lenguaje": "Rust",
+  "rama": "master",
+  "creado": "2020-09-28T15:36:08Z",
+  "ultimo_push": "2026-11-24T15:46:34Z",
+  "tamano_kb": 90160
+ },
+ {
+  "repo": "Chalarangelo/30-seconds-of-code",
+  "estrellas": 129618,
+  "lenguaje": "JavaScript",
+  "rama": "master",
+  "creado": "2017-11-29T17:35:03Z",
+  "ultimo_push": "2026-11-17T00:53:28Z",
+  "tamano_kb": 742546
+ },
+ {
+  "repo": "kubernetes/kubernetes",
+  "estrellas": 129355,
+  "lenguaje": "Go",
+  "rama": "master",
+  "creado": "2014-06-06T22:56:04Z",
+  "ultimo_push": "2026-11-25T17:01:35Z",
+  "tamano_kb": 1568211
+ },
+ {
+  "repo": "shadcn-ui/ui",
+  "estrellas": 129080,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2023-01-04T12:43:27Z",
+  "ultimo_push": "2026-11-25T19:07:40Z",
+  "tamano_kb": 75676
+ },
+ {
+  "repo": "VoltAgent/awesome-design-md",
+  "estrellas": 129062,
+  "lenguaje": "Ninguno",
+  "rama": "main",
+  "creado": "2026-03-31T16:37:01Z",
+  "ultimo_push": "2026-10-28T15:45:40Z",
+  "tamano_kb": 2406
+ },
+ {
+  "repo": "react/react-native",
+  "estrellas": 127002,
+  "lenguaje": "C++",
+  "rama": "main",
+  "creado": "2015-01-09T18:10:16Z",
+  "ultimo_push": "2026-11-25T21:47:17Z",
+  "tamano_kb": 1004115
+ },
+ {
+  "repo": "Hack-with-Github/Awesome-Hacking",
+  "estrellas": 126569,
+  "lenguaje": "Ninguno",
+  "rama": "master",
+  "creado": "2016-03-30T15:47:10Z",
+  "ultimo_push": "2026-10-27T01:45:58Z",
+  "tamano_kb": 1476
+ },
+ {
+  "repo": "microsoft/generative-ai-for-beginners",
+  "estrellas": 124199,
+  "lenguaje": "Jupyter Notebook",
+  "rama": "main",
+  "creado": "2023-06-19T16:28:59Z",
+  "ultimo_push": "2026-11-19T03:43:07Z",
+  "tamano_kb": 6650858
+ },
+ {
+  "repo": "electron/electron",
+  "estrellas": 124092,
+  "lenguaje": "C++",
+  "rama": "main",
+  "creado": "2013-04-12T01:47:36Z",
+  "ultimo_push": "2026-11-25T19:34:34Z",
+  "tamano_kb": 238239
+ },
+ {
+  "repo": "nodejs/node",
+  "estrellas": 124005,
+  "lenguaje": "JavaScript",
+  "rama": "main",
+  "creado": "2014-11-26T19:57:11Z",
+  "ultimo_push": "2026-11-25T21:36:55Z",
+  "tamano_kb": 1702986
+ },
+ {
+  "repo": "earendil-works/pi",
+  "estrellas": 123880,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2025-08-09T14:03:50Z",
+  "ultimo_push": "2026-11-25T22:22:40Z",
+  "tamano_kb": 117916
+ },
+ {
+  "repo": "TauricResearch/TradingAgents",
+  "estrellas": 123760,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2024-12-28T03:31:08Z",
+  "ultimo_push": "2026-11-25T07:27:54Z",
+  "tamano_kb": 11453
+ },
+ {
+  "repo": "JuliusBrussee/caveman",
+  "estrellas": 122841,
+  "lenguaje": "Go",
+  "rama": "main",
+  "creado": "2026-04-04T10:03:00Z",
+  "ultimo_push": "2026-11-24T21:36:13Z",
+  "tamano_kb": 23199
+ },
+ {
+  "repo": "rust-lang/rust",
+  "estrellas": 122473,
+  "lenguaje": "Rust",
+  "rama": "main",
+  "creado": "2010-06-16T20:39:03Z",
+  "ultimo_push": "2026-11-25T20:56:30Z",
+  "tamano_kb": 1063128
+ },
+ {
+  "repo": "browser-use/browser-use",
+  "estrellas": 122066,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2024-10-31T16:00:56Z",
+  "ultimo_push": "2026-11-24T22:48:14Z",
+  "tamano_kb": 43298
+ },
+ {
+  "repo": "Leonxlnx/taste-skill",
+  "estrellas": 121532,
+  "lenguaje": "JavaScript",
+  "rama": "main",
+  "creado": "2026-02-19T21:44:05Z",
+  "ultimo_push": "2026-11-25T22:00:51Z",
+  "tamano_kb": 106267
+ },
+ {
+  "repo": "2dust/v2rayN",
+  "estrellas": 121444,
+  "lenguaje": "C#",
+  "rama": "master",
+  "creado": "2019-07-30T03:47:24Z",
+  "ultimo_push": "2026-11-25T18:46:10Z",
+  "tamano_kb": 51860
+ },
+ {
+  "repo": "godotengine/godot",
+  "estrellas": 120825,
+  "lenguaje": "C++",
+  "rama": "master",
+  "creado": "2014-01-04T16:05:36Z",
+  "ultimo_push": "2026-11-25T14:54:44Z",
+  "tamano_kb": 1992532
+ },
+ {
+  "repo": "addyosmani/agent-skills",
+  "estrellas": 120416,
+  "lenguaje": "JavaScript",
+  "rama": "main",
+  "creado": "2026-02-15T20:20:26Z",
+  "ultimo_push": "2026-11-24T07:11:17Z",
+  "tamano_kb": 2114
+ },
+ {
+  "repo": "immich-app/immich",
+  "estrellas": 120104,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2022-02-03T15:56:27Z",
+  "ultimo_push": "2026-11-25T19:51:37Z",
+  "tamano_kb": 328254
+ },
+ {
+  "repo": "thedotmack/claude-mem",
+  "estrellas": 119748,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2025-08-31T20:50:03Z",
+  "ultimo_push": "2026-11-25T10:59:10Z",
+  "tamano_kb": 965725
+ },
+ {
+  "repo": "justjavac/free-programming-books-zh_CN",
+  "estrellas": 119712,
+  "lenguaje": "Ninguno",
+  "rama": "main",
+  "creado": "2013-11-04T01:59:19Z",
+  "ultimo_push": "2026-07-29T00:39:06Z",
+  "tamano_kb": 1168
+ },
+ {
+  "repo": "mrdoob/three.js",
+  "estrellas": 119393,
+  "lenguaje": "JavaScript",
+  "rama": "dev",
+  "creado": "2010-03-23T18:58:01Z",
+  "ultimo_push": "2026-11-25T14:45:50Z",
+  "tamano_kb": 1709084
+ },
+ {
+  "repo": "jaywcjlove/awesome-mac",
+  "estrellas": 119368,
+  "lenguaje": "Swift",
+  "rama": "master",
+  "creado": "2016-07-17T15:33:47Z",
+  "ultimo_push": "2026-11-25T13:57:43Z",
+  "tamano_kb": 136156
+ },
+ {
+  "repo": "debpalash/VoiceStudio",
+  "estrellas": 118353,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2026-04-09T21:40:26Z",
+  "ultimo_push": "2026-11-25T19:44:39Z",
+  "tamano_kb": 221877
+ },
+ {
+  "repo": "sherlock-project/sherlock",
+  "estrellas": 117549,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2018-12-24T14:30:48Z",
+  "ultimo_push": "2026-11-25T05:14:01Z",
+  "tamano_kb": 19108
+ },
+ {
+  "repo": "paperclipai/paperclip",
+  "estrellas": 117027,
+  "lenguaje": "TypeScript",
+  "rama": "master",
+  "creado": "2026-03-02T15:01:51Z",
+  "ultimo_push": "2026-11-25T22:09:20Z",
+  "tamano_kb": 580561
+ },
+ {
+  "repo": "pbakaus/impeccable",
+  "estrellas": 116854,
+  "lenguaje": "Rust",
+  "rama": "main",
+  "creado": "2025-11-16T01:52:04Z",
+  "ultimo_push": "2026-11-25T07:50:46Z",
+  "tamano_kb": 933135
+ },
+ {
+  "repo": "supabase/supabase",
+  "estrellas": 115490,
+  "lenguaje": "TypeScript",
+  "rama": "master",
+  "creado": "2019-10-12T05:56:49Z",
+  "ultimo_push": "2026-11-25T22:04:03Z",
+  "tamano_kb": 2545534
+ },
+ {
+  "repo": "Panniantong/Agent-Reach",
+  "estrellas": 114701,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2026-02-24T02:10:24Z",
+  "ultimo_push": "2026-11-24T12:25:18Z",
+  "tamano_kb": 3357
+ },
+ {
+  "repo": "d3/d3",
+  "estrellas": 114016,
+  "lenguaje": "Shell",
+  "rama": "main",
+  "creado": "2010-09-27T17:22:42Z",
+  "ultimo_push": "2026-11-23T23:23:19Z",
+  "tamano_kb": 59355
+ },
+ {
+  "repo": "openai/whisper",
+  "estrellas": 113526,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2022-09-16T20:02:54Z",
+  "ultimo_push": "2026-08-31T17:19:19Z",
+  "tamano_kb": 12797
+ },
+ {
+  "repo": "tauri-apps/tauri",
+  "estrellas": 113162,
+  "lenguaje": "Rust",
+  "rama": "dev",
+  "creado": "2019-07-13T09:09:37Z",
+  "ultimo_push": "2026-11-25T20:47:25Z",
+  "tamano_kb": 115591
+ },
+ {
+  "repo": "microsoft/TypeScript",
+  "estrellas": 111902,
+  "lenguaje": "Go",
+  "rama": "main",
+  "creado": "2014-06-17T15:28:39Z",
+  "ultimo_push": "2026-11-25T20:53:15Z",
+  "tamano_kb": 2931803
+ },
+ {
+  "repo": "papers-we-love/papers-we-love",
+  "estrellas": 111855,
+  "lenguaje": "Shell",
+  "rama": "main",
+  "creado": "2013-12-15T14:31:41Z",
+  "ultimo_push": "2026-10-28T23:10:37Z",
+  "tamano_kb": 230768
+ },
+ {
+  "repo": "fatedier/frp",
+  "estrellas": 110793,
+  "lenguaje": "Go",
+  "rama": "dev",
+  "creado": "2015-12-21T15:24:59Z",
+  "ultimo_push": "2026-11-10T09:44:59Z",
+  "tamano_kb": 33195
+ },
+ {
+  "repo": "nexu-io/open-design",
+  "estrellas": 109482,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2026-04-28T04:25:20Z",
+  "ultimo_push": "2026-11-25T18:14:34Z",
+  "tamano_kb": 3660915
+ },
+ {
+  "repo": "axios/axios",
+  "estrellas": 109441,
+  "lenguaje": "JavaScript",
+  "rama": "v1.x",
+  "creado": "2014-08-18T22:30:27Z",
+  "ultimo_push": "2026-11-25T07:09:45Z",
+  "tamano_kb": 30868
+ },
+ {
+  "repo": "google-gemini/gemini-cli",
+  "estrellas": 109106,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2025-04-17T17:04:31Z",
+  "ultimo_push": "2026-11-25T18:19:00Z",
+  "tamano_kb": 105835
+ },
+ {
+  "repo": "rasbt/LLMs-from-scratch",
+  "estrellas": 109051,
+  "lenguaje": "Jupyter Notebook",
+  "rama": "main",
+  "creado": "2023-07-23T18:15:57Z",
+  "ultimo_push": "2026-11-25T17:29:27Z",
+  "tamano_kb": 17487
+ },
+ {
+  "repo": "denoland/deno",
+  "estrellas": 109024,
+  "lenguaje": "Rust",
+  "rama": "main",
+  "creado": "2018-05-15T01:34:26Z",
+  "ultimo_push": "2026-11-17T15:55:36Z",
+  "tamano_kb": 260020
+ },
+ {
+  "repo": "ruanyf/weekly",
+  "estrellas": 108740,
+  "lenguaje": "Ninguno",
+  "rama": "master",
+  "creado": "2018-10-13T12:36:07Z",
+  "ultimo_push": "2026-11-21T15:22:18Z",
+  "tamano_kb": 7791
+ },
+ {
+  "repo": "goldbergyoni/nodebestpractices",
+  "estrellas": 105774,
+  "lenguaje": "Dockerfile",
+  "rama": "master",
+  "creado": "2017-09-15T08:33:19Z",
+  "ultimo_push": "2026-06-15T11:41:04Z",
+  "tamano_kb": 69590
+ },
+ {
+  "repo": "D4Vinci/Scrapling",
+  "estrellas": 105771,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2024-10-13T20:29:53Z",
+  "ultimo_push": "2026-11-25T17:41:21Z",
+  "tamano_kb": 15989
+ },
+ {
+  "repo": "pytorch/pytorch",
+  "estrellas": 105749,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2016-08-13T05:26:41Z",
+  "ultimo_push": "2026-11-25T22:22:53Z",
+  "tamano_kb": 1737161
+ },
+ {
+  "repo": "microsoft/terminal",
+  "estrellas": 105509,
+  "lenguaje": "C++",
+  "rama": "main",
+  "creado": "2017-08-11T18:38:22Z",
+  "ultimo_push": "2026-11-25T21:49:35Z",
+  "tamano_kb": 181941
+ },
+ {
+  "repo": "ruvnet/RuView",
+  "estrellas": 105177,
+  "lenguaje": "Rust",
+  "rama": "main",
+  "creado": "2025-06-07T04:32:30Z",
+  "ultimo_push": "2026-11-25T18:11:08Z",
+  "tamano_kb": 429617
+ },
+ {
+  "repo": "fastapi/fastapi",
+  "estrellas": 105031,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2018-12-08T08:21:47Z",
+  "ultimo_push": "2026-11-24T11:14:37Z",
+  "tamano_kb": 58785
+ },
+ {
+  "repo": "Anduin2017/HowToCook",
+  "estrellas": 104301,
+  "lenguaje": "Ninguno",
+  "rama": "master",
+  "creado": "2020-02-29T10:43:49Z",
+  "ultimo_push": "2026-11-17T15:15:21Z",
+  "tamano_kb": 526033
+ },
+ {
+  "repo": "neovim/neovim",
+  "estrellas": 103930,
+  "lenguaje": "Vim Script",
+  "rama": "master",
+  "creado": "2014-01-31T13:39:22Z",
+  "ultimo_push": "2026-11-25T21:18:51Z",
+  "tamano_kb": 410292
+ },
+ {
+  "repo": "angular/angular",
+  "estrellas": 101589,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2014-09-18T16:12:01Z",
+  "ultimo_push": "2026-11-25T18:43:02Z",
+  "tamano_kb": 676945
+ },
+ {
+  "repo": "NationalSecurityAgency/ghidra",
+  "estrellas": 101338,
+  "lenguaje": "Java",
+  "rama": "master",
+  "creado": "2019-03-01T03:27:48Z",
+  "ultimo_push": "2026-11-25T09:30:00Z",
+  "tamano_kb": 417990
+ },
+ {
+  "repo": "microsoft/playwright",
+  "estrellas": 101069,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2019-11-15T18:32:42Z",
+  "ultimo_push": "2026-11-25T22:06:55Z",
+  "tamano_kb": 248547
+ },
+ {
+  "repo": "localsend/localsend",
+  "estrellas": 100836,
+  "lenguaje": "Dart",
+  "rama": "main",
+  "creado": "2022-12-16T00:46:07Z",
+  "ultimo_push": "2026-11-24T15:18:45Z",
+  "tamano_kb": 24411
+ },
+ {
+  "repo": "ant-design/ant-design",
+  "estrellas": 100378,
+  "lenguaje": "TypeScript",
+  "rama": "master",
+  "creado": "2015-04-24T15:37:24Z",
+  "ultimo_push": "2026-11-25T21:24:30Z",
+  "tamano_kb": 282887
+ },
+ {
+  "repo": "tt-a1i/archify",
+  "estrellas": 99896,
+  "lenguaje": "JavaScript",
+  "rama": "main",
+  "creado": "2026-04-15T05:27:37Z",
+  "ultimo_push": "2026-11-25T21:11:33Z",
+  "tamano_kb": 1926861
+ },
+ {
+  "repo": "mui/material-ui",
+  "estrellas": 99396,
+  "lenguaje": "JavaScript",
+  "rama": "master",
+  "creado": "2014-08-18T19:11:54Z",
+  "ultimo_push": "2026-11-25T21:15:00Z",
+  "tamano_kb": 749568
+ },
+ {
+  "repo": "OpenCut-app/OpenCut",
+  "estrellas": 99369,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2025-06-22T08:02:17Z",
+  "ultimo_push": "2026-09-24T09:24:44Z",
+  "tamano_kb": 28243
+ },
+ {
+  "repo": "hacksider/Deep-Live-Cam",
+  "estrellas": 98923,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2023-09-24T13:19:31Z",
+  "ultimo_push": "2026-11-08T08:37:24Z",
+  "tamano_kb": 156324
+ },
+ {
+  "repo": "tailwindlabs/tailwindcss",
+  "estrellas": 98829,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2017-10-06T14:59:14Z",
+  "ultimo_push": "2026-11-25T14:45:56Z",
+  "tamano_kb": 115166
+ },
+ {
+  "repo": "punkpeye/awesome-mcp-servers",
+  "estrellas": 98504,
+  "lenguaje": "Ninguno",
+  "rama": "main",
+  "creado": "2024-11-30T04:49:10Z",
+  "ultimo_push": "2026-11-25T07:42:26Z",
+  "tamano_kb": 654024
+ },
+ {
+  "repo": "vllm-project/vllm",
+  "estrellas": 97566,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2023-02-09T11:23:20Z",
+  "ultimo_push": "2026-11-25T22:01:10Z",
+  "tamano_kb": 393163
+ },
+ {
+  "repo": "Stirling-Tools/Stirling-PDF",
+  "estrellas": 97457,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2023-01-27T18:22:42Z",
+  "ultimo_push": "2026-11-25T22:16:23Z",
+  "tamano_kb": 722667
+ },
+ {
+  "repo": "microsoft/Web-Dev-For-Beginners",
+  "estrellas": 97168,
+  "lenguaje": "JavaScript",
+  "rama": "main",
+  "creado": "2020-11-10T02:44:00Z",
+  "ultimo_push": "2026-11-18T01:50:01Z",
+  "tamano_kb": 2204450
+ },
+ {
+  "repo": "oven-sh/bun",
+  "estrellas": 96972,
+  "lenguaje": "Rust",
+  "rama": "main",
+  "creado": "2021-04-14T00:48:17Z",
+  "ultimo_push": "2026-11-25T22:22:30Z",
+  "tamano_kb": 1722878
+ },
+ {
+  "repo": "3b1b/manim",
+  "estrellas": 96964,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2015-03-22T18:50:58Z",
+  "ultimo_push": "2026-09-09T16:23:48Z",
+  "tamano_kb": 77331
+ },
+ {
+  "repo": "nvm-sh/nvm",
+  "estrellas": 96313,
+  "lenguaje": "Shell",
+  "rama": "master",
+  "creado": "2010-04-15T17:47:47Z",
+  "ultimo_push": "2026-11-25T08:56:53Z",
+  "tamano_kb": 5015
+ },
+ {
+  "repo": "odysseus-dev/odysseus",
+  "estrellas": 95961,
+  "lenguaje": "Python",
+  "rama": "dev",
+  "creado": "2026-05-31T14:05:51Z",
+  "ultimo_push": "2026-11-24T10:36:48Z",
+  "tamano_kb": 51640
+ },
+ {
+  "repo": "puppeteer/puppeteer",
+  "estrellas": 95904,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2017-05-09T22:16:13Z",
+  "ultimo_push": "2026-11-25T17:52:58Z",
+  "tamano_kb": 1635894
+ },
+ {
+  "repo": "zed-industries/zed",
+  "estrellas": 95739,
+  "lenguaje": "Rust",
+  "rama": "main",
+  "creado": "2021-02-20T03:01:06Z",
+  "ultimo_push": "2026-11-25T22:08:37Z",
+  "tamano_kb": 557979
+ },
+ {
+  "repo": "iluwatar/java-design-patterns",
+  "estrellas": 94909,
+  "lenguaje": "Java",
+  "rama": "master",
+  "creado": "2014-08-09T16:45:18Z",
+  "ultimo_push": "2026-10-08T12:44:21Z",
+  "tamano_kb": 48731
+ },
+ {
+  "repo": "louislam/uptime-kuma",
+  "estrellas": 94882,
+  "lenguaje": "JavaScript",
+  "rama": "master",
+  "creado": "2021-07-03T01:02:42Z",
+  "ultimo_push": "2026-11-25T11:56:41Z",
+  "tamano_kb": 40393
+ },
+ {
+  "repo": "infiniflow/ragflow",
+  "estrellas": 94705,
+  "lenguaje": "Go",
+  "rama": "main",
+  "creado": "2023-12-12T06:13:13Z",
+  "ultimo_push": "2026-11-25T13:09:35Z",
+  "tamano_kb": 199523
+ },
+ {
+  "repo": "Egonex-AI/Understand-Anything",
+  "estrellas": 94411,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2026-03-15T02:30:51Z",
+  "ultimo_push": "2026-11-25T06:30:57Z",
+  "tamano_kb": 35722
+ },
+ {
+  "repo": "OpenHands/OpenHands",
+  "estrellas": 94335,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2024-03-13T03:33:31Z",
+  "ultimo_push": "2026-11-25T22:21:38Z",
+  "tamano_kb": 715921
+ },
+ {
+  "repo": "PaddlePaddle/PaddleOCR",
+  "estrellas": 93208,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2020-05-08T10:38:16Z",
+  "ultimo_push": "2026-09-16T03:31:50Z",
+  "tamano_kb": 1970859
+ },
+ {
+  "repo": "astral-sh/uv",
+  "estrellas": 92663,
+  "lenguaje": "Rust",
+  "rama": "main",
+  "creado": "2023-10-02T20:24:11Z",
+  "ultimo_push": "2026-11-25T21:21:55Z",
+  "tamano_kb": 233698
+ },
+ {
+  "repo": "home-assistant/core",
+  "estrellas": 92532,
+  "lenguaje": "Python",
+  "rama": "dev",
+  "creado": "2013-09-17T07:29:48Z",
+  "ultimo_push": "2026-11-25T22:22:55Z",
+  "tamano_kb": 952936
+ },
+ {
+  "repo": "microsoft/ML-For-Beginners",
+  "estrellas": 92480,
+  "lenguaje": "Jupyter Notebook",
+  "rama": "main",
+  "creado": "2021-03-03T01:34:05Z",
+  "ultimo_push": "2026-11-07T00:35:05Z",
+  "tamano_kb": 2276165
+ },
+ {
+  "repo": "modelcontextprotocol/servers",
+  "estrellas": 92249,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2024-11-19T01:10:17Z",
+  "ultimo_push": "2026-11-25T05:08:57Z",
+  "tamano_kb": 34900
+ },
+ {
+  "repo": "django/django",
+  "estrellas": 91906,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2012-04-28T02:47:18Z",
+  "ultimo_push": "2026-11-25T12:49:52Z",
+  "tamano_kb": 285063
+ },
+ {
+  "repo": "MunGell/awesome-for-beginners",
+  "estrellas": 91783,
+  "lenguaje": "Ninguno",
+  "rama": "main",
+  "creado": "2015-10-24T19:53:36Z",
+  "ultimo_push": "2026-11-24T10:14:02Z",
+  "tamano_kb": 1036
+ },
+ {
+  "repo": "opencv/opencv",
+  "estrellas": 91727,
+  "lenguaje": "C++",
+  "rama": "5.x",
+  "creado": "2012-07-19T09:40:17Z",
+  "ultimo_push": "2026-11-25T14:34:00Z",
+  "tamano_kb": 573710
+ },
+ {
+  "repo": "storybookjs/storybook",
+  "estrellas": 91723,
+  "lenguaje": "TypeScript",
+  "rama": "next",
+  "creado": "2016-03-18T04:23:44Z",
+  "ultimo_push": "2026-11-25T19:38:41Z",
+  "tamano_kb": 1160071
+ },
+ {
+  "repo": "mermaid-js/mermaid",
+  "estrellas": 91253,
+  "lenguaje": "TypeScript",
+  "rama": "develop",
+  "creado": "2014-11-01T23:52:32Z",
+  "ultimo_push": "2026-11-25T14:26:37Z",
+  "tamano_kb": 284552
+ },
+ {
+  "repo": "koala73/worldmonitor",
+  "estrellas": 91180,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2026-01-08T17:26:06Z",
+  "ultimo_push": "2026-11-25T18:07:03Z",
+  "tamano_kb": 385843
+ },
+ {
+  "repo": "syncthing/syncthing",
+  "estrellas": 90829,
+  "lenguaje": "Go",
+  "rama": "main",
+  "creado": "2013-11-26T09:48:21Z",
+  "ultimo_push": "2026-11-25T16:28:45Z",
+  "tamano_kb": 128019
+ },
+ {
+  "repo": "bitcoin/bitcoin",
+  "estrellas": 90765,
+  "lenguaje": "C++",
+  "rama": "master",
+  "creado": "2010-12-19T15:16:43Z",
+  "ultimo_push": "2026-11-25T20:38:45Z",
+  "tamano_kb": 333899
+ },
+ {
+  "repo": "gohugoio/hugo",
+  "estrellas": 90565,
+  "lenguaje": "Go",
+  "rama": "master",
+  "creado": "2013-07-04T15:26:26Z",
+  "ultimo_push": "2026-11-25T20:12:06Z",
+  "tamano_kb": 153905
+ },
+ {
+  "repo": "cheaper-inference/OmniRoute",
+  "estrellas": 90322,
+  "lenguaje": "TypeScript",
+  "rama": "release/v3.8.55",
+  "creado": "2026-02-13T12:38:31Z",
+  "ultimo_push": "2026-11-25T22:19:13Z",
+  "tamano_kb": 3879487
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "estrellas": 90116,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2026-03-10T01:51:06Z",
+  "ultimo_push": "2026-11-25T22:20:17Z",
+  "tamano_kb": 557135
+ },
+ {
+  "repo": "sveltejs/svelte",
+  "estrellas": 89925,
+  "lenguaje": "JavaScript",
+  "rama": "main",
+  "creado": "2016-11-20T18:13:05Z",
+  "ultimo_push": "2026-11-25T22:17:32Z",
+  "tamano_kb": 126106
+ },
+ {
+  "repo": "gin-gonic/gin",
+  "estrellas": 89579,
+  "lenguaje": "Go",
+  "rama": "master",
+  "creado": "2014-06-16T23:57:25Z",
+  "ultimo_push": "2026-10-10T04:20:35Z",
+  "tamano_kb": 10657
+ },
+ {
+  "repo": "ChatGPTNextWeb/NextChat",
+  "estrellas": 88985,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2023-03-10T18:27:54Z",
+  "ultimo_push": "2026-10-20T10:19:31Z",
+  "tamano_kb": 23969
+ },
+ {
+  "repo": "datawhalechina/hello-agents",
+  "estrellas": 87949,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2025-09-07T09:50:24Z",
+  "ultimo_push": "2026-11-13T12:20:01Z",
+  "tamano_kb": 318567
+ },
+ {
+  "repo": "unclecode/crawl4ai",
+  "estrellas": 87896,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2024-05-09T09:48:50Z",
+  "ultimo_push": "2026-11-23T06:00:27Z",
+  "tamano_kb": 152400
+ },
+ {
+  "repo": "rtk-ai/rtk",
+  "estrellas": 87832,
+  "lenguaje": "Rust",
+  "rama": "develop",
+  "creado": "2026-01-22T16:54:16Z",
+  "ultimo_push": "2026-11-25T06:34:15Z",
+  "tamano_kb": 20303
+ },
+ {
+  "repo": "Ebony-Vinyl/dsh-our-free-model",
+  "estrellas": 87074,
+  "lenguaje": "JavaScript",
+  "rama": "main",
+  "creado": "2026-09-24T16:17:19Z",
+  "ultimo_push": "2026-11-25T15:42:39Z",
+  "tamano_kb": 328879
+ },
+ {
+  "repo": "666ghj/MiroFish",
+  "estrellas": 86708,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2025-11-26T04:23:02Z",
+  "ultimo_push": "2026-10-16T03:32:19Z",
+  "tamano_kb": 16817
+ },
+ {
+  "repo": "lobehub/lobehub",
+  "estrellas": 86143,
+  "lenguaje": "TypeScript",
+  "rama": "canary",
+  "creado": "2023-05-21T07:19:12Z",
+  "ultimo_push": "2026-11-25T19:58:15Z",
+  "tamano_kb": 662167
+ },
+ {
+  "repo": "bytedance/deer-flow",
+  "estrellas": 85802,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2025-05-07T02:50:19Z",
+  "ultimo_push": "2026-11-25T15:24:51Z",
+  "tamano_kb": 111643
+ },
+ {
+  "repo": "laravel/laravel",
+  "estrellas": 85447,
+  "lenguaje": "Blade",
+  "rama": "13.x",
+  "creado": "2011-06-08T03:06:08Z",
+  "ultimo_push": "2026-11-25T15:43:55Z",
+  "tamano_kb": 11051
+ },
+ {
+  "repo": "macrozheng/mall",
+  "estrellas": 85080,
+  "lenguaje": "Java",
+  "rama": "master",
+  "creado": "2018-04-04T01:11:44Z",
+  "ultimo_push": "2026-09-15T02:34:44Z",
+  "tamano_kb": 58744
+ },
+ {
+  "repo": "TapXWorld/ChinaTextbook",
+  "estrellas": 85080,
+  "lenguaje": "Ninguno",
+  "rama": "master",
+  "creado": "2020-01-05T04:11:06Z",
+  "ultimo_push": "2026-10-26T07:05:48Z",
+  "tamano_kb": 43543918
+ },
+ {
+  "repo": "Developer-Y/cs-video-courses",
+  "estrellas": 84990,
+  "lenguaje": "Ninguno",
+  "rama": "master",
+  "creado": "2016-10-21T17:02:11Z",
+  "ultimo_push": "2026-11-24T17:13:22Z",
+  "tamano_kb": 1577
+ },
+ {
+  "repo": "career-ops-hq/career-ops",
+  "estrellas": 84835,
+  "lenguaje": "JavaScript",
+  "rama": "main",
+  "creado": "2026-04-04T18:21:18Z",
+  "ultimo_push": "2026-11-25T10:53:56Z",
+  "tamano_kb": 160352
+ },
+ {
+  "repo": "junegunn/fzf",
+  "estrellas": 84485,
+  "lenguaje": "Go",
+  "rama": "master",
+  "creado": "2013-10-23T16:04:23Z",
+  "ultimo_push": "2026-11-24T12:49:22Z",
+  "tamano_kb": 8528
+ },
+ {
+  "repo": "realworld-apps/realworld",
+  "estrellas": 84411,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2016-02-26T20:49:53Z",
+  "ultimo_push": "2026-11-20T12:36:08Z",
+  "tamano_kb": 35434
+ },
+ {
+  "repo": "opendatalab/MinerU",
+  "estrellas": 84330,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2024-02-29T08:52:34Z",
+  "ultimo_push": "2026-11-22T18:08:38Z",
+  "tamano_kb": 191024
+ },
+ {
+  "repo": "vitejs/vite",
+  "estrellas": 84104,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2020-04-21T05:03:57Z",
+  "ultimo_push": "2026-11-25T18:02:57Z",
+  "tamano_kb": 78393
+ },
+ {
+  "repo": "jesseduffield/lazygit",
+  "estrellas": 84082,
+  "lenguaje": "Go",
+  "rama": "master",
+  "creado": "2018-05-19T00:53:06Z",
+  "ultimo_push": "2026-11-23T09:12:27Z",
+  "tamano_kb": 169411
+ },
+ {
+  "repo": "OpenMontageInc/OpenMontage",
+  "estrellas": 83318,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2026-03-29T15:23:22Z",
+  "ultimo_push": "2026-11-16T06:55:27Z",
+  "tamano_kb": 78331
+ },
+ {
+  "repo": "swisskyrepo/PayloadsAllTheThings",
+  "estrellas": 82943,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2016-10-18T07:29:07Z",
+  "ultimo_push": "2026-10-30T15:58:03Z",
+  "tamano_kb": 23349
+ },
+ {
+  "repo": "ruvnet/ruflo",
+  "estrellas": 82419,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2025-06-02T21:24:20Z",
+  "ultimo_push": "2026-11-25T14:44:06Z",
+  "tamano_kb": 753389
+ },
+ {
+  "repo": "tonsky/FiraCode",
+  "estrellas": 82219,
+  "lenguaje": "Clojure",
+  "rama": "master",
+  "creado": "2014-11-11T19:32:38Z",
+  "ultimo_push": "2026-11-18T21:00:47Z",
+  "tamano_kb": 91062
+ },
+ {
+  "repo": "Z4nzu/hackingtool",
+  "estrellas": 82194,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2020-04-11T09:21:31Z",
+  "ultimo_push": "2026-10-31T07:48:48Z",
+  "tamano_kb": 6644
+ },
+ {
+  "repo": "spring-projects/spring-boot",
+  "estrellas": 81984,
+  "lenguaje": "Java",
+  "rama": "main",
+  "creado": "2012-10-19T15:02:57Z",
+  "ultimo_push": "2026-11-24T19:53:20Z",
+  "tamano_kb": 227315
+ },
+ {
+  "repo": "netdata/netdata",
+  "estrellas": 81644,
+  "lenguaje": "Go",
+  "rama": "master",
+  "creado": "2013-06-17T18:39:10Z",
+  "ultimo_push": "2026-11-25T13:57:54Z",
+  "tamano_kb": 345771
+ },
+ {
+  "repo": "storytold/photocraft",
+  "estrellas": 81495,
+  "lenguaje": "Rust",
+  "rama": "main",
+  "creado": "2026-09-30T13:37:48Z",
+  "ultimo_push": "2026-11-25T21:23:29Z",
+  "tamano_kb": 219049
+ },
+ {
+  "repo": "abi/screenshot-to-code",
+  "estrellas": 81437,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2023-11-14T17:53:32Z",
+  "ultimo_push": "2026-11-15T15:07:36Z",
+  "tamano_kb": 11072
+ },
+ {
+  "repo": "ventoy/Ventoy",
+  "estrellas": 81183,
+  "lenguaje": "C",
+  "rama": "master",
+  "creado": "2020-03-10T15:19:19Z",
+  "ultimo_push": "2026-11-24T02:22:06Z",
+  "tamano_kb": 226991
+ },
+ {
+  "repo": "microsoft/ai-agents-for-beginners",
+  "estrellas": 80973,
+  "lenguaje": "Jupyter Notebook",
+  "rama": "main",
+  "creado": "2024-11-28T10:42:52Z",
+  "ultimo_push": "2026-11-17T09:24:01Z",
+  "tamano_kb": 3810026
+ },
+ {
+  "repo": "hoppscotch/hoppscotch",
+  "estrellas": 80973,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2019-08-21T13:15:24Z",
+  "ultimo_push": "2026-11-25T09:21:52Z",
+  "tamano_kb": 101151
+ },
+ {
+  "repo": "shareAI-lab/learn-claude-code",
+  "estrellas": 80894,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2025-06-29T15:34:15Z",
+  "ultimo_push": "2026-11-15T13:41:46Z",
+  "tamano_kb": 6669
+ },
+ {
+  "repo": "headroomlabs-ai/headroom",
+  "estrellas": 80862,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2026-01-07T19:58:51Z",
+  "ultimo_push": "2026-11-25T22:19:52Z",
+  "tamano_kb": 109982
+ },
+ {
+  "repo": "awesomedata/awesome-public-datasets",
+  "estrellas": 80418,
+  "lenguaje": "Ninguno",
+  "rama": "master",
+  "creado": "2014-11-20T06:20:50Z",
+  "ultimo_push": "2026-11-25T19:23:53Z",
+  "tamano_kb": 1695
+ },
+ {
+  "repo": "ComposioHQ/awesome-claude-skills",
+  "estrellas": 80310,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2025-10-17T07:15:01Z",
+  "ultimo_push": "2026-09-18T07:16:11Z",
+  "tamano_kb": 3663
+ },
+ {
+  "repo": "unslothai/unsloth",
+  "estrellas": 80246,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2023-11-29T16:50:09Z",
+  "ultimo_push": "2026-11-25T22:21:44Z",
+  "tamano_kb": 768705
+ },
+ {
+  "repo": "hugohe3/ppt-master",
+  "estrellas": 80184,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2025-12-10T06:54:33Z",
+  "ultimo_push": "2026-11-20T08:41:50Z",
+  "tamano_kb": 141653
+ },
+ {
+  "repo": "obsproject/obs-studio",
+  "estrellas": 80127,
+  "lenguaje": "C",
+  "rama": "master",
+  "creado": "2013-10-01T02:40:31Z",
+  "ultimo_push": "2026-11-23T00:47:28Z",
+  "tamano_kb": 85644
+ },
+ {
+  "repo": "rohitg00/ai-engineering-from-scratch",
+  "estrellas": 80123,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2026-03-18T18:38:02Z",
+  "ultimo_push": "2026-11-25T15:31:09Z",
+  "tamano_kb": 198654
+ },
+ {
+  "repo": "coder/code-server",
+  "estrellas": 79948,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2019-02-27T16:50:41Z",
+  "ultimo_push": "2026-11-25T16:15:16Z",
+  "tamano_kb": 54619
+ },
+ {
+  "repo": "anuraghazra/github-readme-stats",
+  "estrellas": 79835,
+  "lenguaje": "JavaScript",
+  "rama": "master",
+  "creado": "2020-07-09T10:34:22Z",
+  "ultimo_push": "2026-10-01T01:02:55Z",
+  "tamano_kb": 7982
+ },
+ {
+  "repo": "AppFlowy-IO/AppFlowy",
+  "estrellas": 79549,
+  "lenguaje": "Dart",
+  "rama": "main",
+  "creado": "2021-06-16T12:56:48Z",
+  "ultimo_push": "2026-11-15T11:08:51Z",
+  "tamano_kb": 93941
+ },
+ {
+  "repo": "caddyserver/caddy",
+  "estrellas": 79540,
+  "lenguaje": "Go",
+  "rama": "master",
+  "creado": "2015-01-13T19:45:03Z",
+  "ultimo_push": "2026-11-24T07:49:20Z",
+  "tamano_kb": 21939
+ },
+ {
+  "repo": "Asabeneh/30-Days-Of-Python",
+  "estrellas": 79536,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2019-11-19T17:24:16Z",
+  "ultimo_push": "2026-09-30T08:10:34Z",
+  "tamano_kb": 31550
+ },
+ {
+  "repo": "pingdotgg/t3code",
+  "estrellas": 79334,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2026-02-08T23:46:22Z",
+  "ultimo_push": "2026-11-25T22:17:00Z",
+  "tamano_kb": 1072272
+ },
+ {
+  "repo": "doocs/advanced-java",
+  "estrellas": 79206,
+  "lenguaje": "Java",
+  "rama": "main",
+  "creado": "2018-10-06T11:38:30Z",
+  "ultimo_push": "2026-11-14T02:29:01Z",
+  "tamano_kb": 34506
+ },
+ {
+  "repo": "elastic/elasticsearch",
+  "estrellas": 78816,
+  "lenguaje": "Java",
+  "rama": "main",
+  "creado": "2010-02-08T13:20:56Z",
+  "ultimo_push": "2026-11-25T22:13:12Z",
+  "tamano_kb": 1892830
+ },
+ {
+  "repo": "colbymchenry/codegraph",
+  "estrellas": 78695,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2026-01-18T21:45:37Z",
+  "ultimo_push": "2026-11-23T22:55:00Z",
+  "tamano_kb": 60557
+ },
+ {
+  "repo": "python/cpython",
+  "estrellas": 78447,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2017-02-10T19:23:51Z",
+  "ultimo_push": "2026-11-25T20:05:49Z",
+  "tamano_kb": 920119
+ },
+ {
+  "repo": "toeverything/AFFiNE",
+  "estrellas": 78441,
+  "lenguaje": "TypeScript",
+  "rama": "canary",
+  "creado": "2022-07-31T18:45:21Z",
+  "ultimo_push": "2026-11-25T22:16:47Z",
+  "tamano_kb": 463583
+ },
+ {
+  "repo": "cloudflare/security-audit-skill",
+  "estrellas": 78329,
+  "lenguaje": "JavaScript",
+  "rama": "main",
+  "creado": "2026-06-18T14:08:44Z",
+  "ultimo_push": "2026-09-14T19:29:02Z",
+  "tamano_kb": 143
+ },
+ {
+  "repo": "grafana/grafana",
+  "estrellas": 78181,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2013-12-11T15:59:56Z",
+  "ultimo_push": "2026-11-25T22:12:29Z",
+  "tamano_kb": 2163437
+ },
+ {
+  "repo": "redis/redis",
+  "estrellas": 77751,
+  "lenguaje": "C",
+  "rama": "unstable",
+  "creado": "2009-03-21T22:32:25Z",
+  "ultimo_push": "2026-11-25T10:29:41Z",
+  "tamano_kb": 221637
+ },
+ {
+  "repo": "tesseract-ocr/tesseract",
+  "estrellas": 77659,
+  "lenguaje": "C++",
+  "rama": "main",
+  "creado": "2014-08-12T18:04:59Z",
+  "ultimo_push": "2026-11-25T22:14:53Z",
+  "tamano_kb": 55399
+ },
+ {
+  "repo": "tensorflow/models",
+  "estrellas": 77634,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2016-02-05T01:15:20Z",
+  "ultimo_push": "2026-11-16T22:46:00Z",
+  "tamano_kb": 660062
+ },
+ {
+  "repo": "usestrix/strix",
+  "estrellas": 77577,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2025-08-05T21:28:30Z",
+  "ultimo_push": "2026-11-25T21:54:01Z",
+  "tamano_kb": 18624
+ },
+ {
+  "repo": "eternity4719/HowToLiveBetter",
+  "estrellas": 77570,
+  "lenguaje": "HTML",
+  "rama": "main",
+  "creado": "2026-09-07T01:53:36Z",
+  "ultimo_push": "2026-11-25T10:22:55Z",
+  "tamano_kb": 23010
+ },
+ {
+  "repo": "openai/openai-cookbook",
+  "estrellas": 77496,
+  "lenguaje": "Jupyter Notebook",
+  "rama": "main",
+  "creado": "2022-03-11T02:08:53Z",
+  "ultimo_push": "2026-11-25T01:37:26Z",
+  "tamano_kb": 1032553
+ },
+ {
+  "repo": "ocornut/imgui",
+  "estrellas": 77247,
+  "lenguaje": "C++",
+  "rama": "master",
+  "creado": "2014-07-21T14:29:47Z",
+  "ultimo_push": "2026-11-24T19:16:48Z",
+  "tamano_kb": 135144
+ },
+ {
+  "repo": "nestjs/nest",
+  "estrellas": 77179,
+  "lenguaje": "TypeScript",
+  "rama": "master",
+  "creado": "2017-02-04T20:12:52Z",
+  "ultimo_push": "2026-11-25T14:11:35Z",
+  "tamano_kb": 496203
+ },
+ {
+  "repo": "FortAwesome/Font-Awesome",
+  "estrellas": 77054,
+  "lenguaje": "JavaScript",
+  "rama": "7.x",
+  "creado": "2012-02-17T14:19:43Z",
+  "ultimo_push": "2026-07-15T18:15:53Z",
+  "tamano_kb": 162598
+ },
+ {
+  "repo": "PKUFlyingPig/cs-self-learning",
+  "estrellas": 76869,
+  "lenguaje": "HTML",
+  "rama": "master",
+  "creado": "2021-10-20T13:43:42Z",
+  "ultimo_push": "2026-09-17T02:11:53Z",
+  "tamano_kb": 72063
+ },
+ {
+  "repo": "chrislgarry/Apollo-11",
+  "estrellas": 76832,
+  "lenguaje": "Assembly",
+  "rama": "master",
+  "creado": "2014-04-03T15:45:02Z",
+  "ultimo_push": "2026-10-29T03:37:54Z",
+  "tamano_kb": 3331
+ },
+ {
+  "repo": "MisterBooo/LeetCodeAnimation",
+  "estrellas": 76714,
+  "lenguaje": "Java",
+  "rama": "master",
+  "creado": "2018-12-06T08:01:22Z",
+  "ultimo_push": "2026-06-12T13:49:06Z",
+  "tamano_kb": 510338
+ },
+ {
+  "repo": "hiyouga/LlamaFactory",
+  "estrellas": 76282,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2023-05-28T10:09:12Z",
+  "ultimo_push": "2026-11-25T04:38:40Z",
+  "tamano_kb": 14393
+ },
+ {
+  "repo": "tw93/Mole",
+  "estrellas": 76184,
+  "lenguaje": "Shell",
+  "rama": "main",
+  "creado": "2025-09-23T06:38:40Z",
+  "ultimo_push": "2026-11-25T09:11:07Z",
+  "tamano_kb": 331199
+ },
+ {
+  "repo": "openbq-org/OpenBB",
+  "estrellas": 75736,
+  "lenguaje": "Python",
+  "rama": "develop",
+  "creado": "2020-12-20T10:46:38Z",
+  "ultimo_push": "2026-11-18T22:42:00Z",
+  "tamano_kb": 2439947
+ },
+ {
+  "repo": "Fission-AI/OpenSpec",
+  "estrellas": 75722,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2025-08-05T10:37:45Z",
+  "ultimo_push": "2026-11-25T02:07:01Z",
+  "tamano_kb": 13396
+ },
+ {
+  "repo": "remotion-dev/remotion",
+  "estrellas": 75713,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2020-06-23T19:49:10Z",
+  "ultimo_push": "2026-11-25T16:53:08Z",
+  "tamano_kb": 4478649
+ },
+ {
+  "repo": "apache/superset",
+  "estrellas": 75681,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2015-07-21T18:55:34Z",
+  "ultimo_push": "2026-11-25T22:09:47Z",
+  "tamano_kb": 1581524
+ },
+ {
+  "repo": "Eugeny/tabby",
+  "estrellas": 75583,
+  "lenguaje": "TypeScript",
+  "rama": "master",
+  "creado": "2016-12-23T09:06:10Z",
+  "ultimo_push": "2026-11-25T04:03:27Z",
+  "tamano_kb": 100388
+ },
+ {
+  "repo": "enaqx/awesome-react",
+  "estrellas": 75407,
+  "lenguaje": "Ninguno",
+  "rama": "master",
+  "creado": "2014-08-06T05:31:44Z",
+  "ultimo_push": "2026-09-04T01:13:20Z",
+  "tamano_kb": 2637
+ },
+ {
+  "repo": "pallets/flask",
+  "estrellas": 75279,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2010-04-06T11:11:59Z",
+  "ultimo_push": "2026-10-30T15:05:22Z",
+  "tamano_kb": 12227
+ },
+ {
+  "repo": "juliangarnier/anime",
+  "estrellas": 75073,
+  "lenguaje": "JavaScript",
+  "rama": "master",
+  "creado": "2016-03-13T21:37:45Z",
+  "ultimo_push": "2026-11-02T22:25:55Z",
+  "tamano_kb": 185735
+ },
+ {
+  "repo": "mvanhorn/last30days-skill",
+  "estrellas": 75049,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2026-01-23T20:37:37Z",
+  "ultimo_push": "2026-11-25T17:59:27Z",
+  "tamano_kb": 59239
+ },
+ {
+  "repo": "danielmiessler/SecLists",
+  "estrellas": 74957,
+  "lenguaje": "PHP",
+  "rama": "master",
+  "creado": "2012-02-19T01:30:18Z",
+  "ultimo_push": "2026-11-25T17:10:06Z",
+  "tamano_kb": 3774926
+ },
+ {
+  "repo": "josephmisiti/awesome-machine-learning",
+  "estrellas": 74912,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2014-07-15T19:11:19Z",
+  "ultimo_push": "2026-11-25T14:12:01Z",
+  "tamano_kb": 2810
+ },
+ {
+  "repo": "thedaviddias/Front-End-Checklist",
+  "estrellas": 74822,
+  "lenguaje": "MDX",
+  "rama": "main",
+  "creado": "2017-10-16T10:12:36Z",
+  "ultimo_push": "2026-10-31T05:44:22Z",
+  "tamano_kb": 8389
+ },
+ {
+  "repo": "fffaraz/awesome-cpp",
+  "estrellas": 74625,
+  "lenguaje": "Ninguno",
+  "rama": "master",
+  "creado": "2014-07-17T08:51:11Z",
+  "ultimo_push": "2026-11-20T04:55:36Z",
+  "tamano_kb": 2625
+ },
+ {
+  "repo": "ZhuLinsen/daily_stock_analysis",
+  "estrellas": 74550,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2026-01-10T06:43:20Z",
+  "ultimo_push": "2026-11-25T15:17:41Z",
+  "tamano_kb": 124336
+ },
+ {
+  "repo": "unionlabs/union",
+  "estrellas": 73708,
+  "lenguaje": "Rust",
+  "rama": "main",
+  "creado": "2023-05-16T22:33:39Z",
+  "ultimo_push": "2026-07-25T18:20:02Z",
+  "tamano_kb": 485234
+ },
+ {
+  "repo": "blader/humanizer",
+  "estrellas": 73566,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2026-01-18T05:30:15Z",
+  "ultimo_push": "2026-11-19T18:53:14Z",
+  "tamano_kb": 276
+ },
+ {
+  "repo": "strapi/strapi",
+  "estrellas": 73549,
+  "lenguaje": "TypeScript",
+  "rama": "develop",
+  "creado": "2015-09-30T15:34:48Z",
+  "ultimo_push": "2026-11-25T20:35:46Z",
+  "tamano_kb": 802443
+ },
+ {
+  "repo": "ai-job-search-dev/ai-job-search",
+  "estrellas": 73491,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2026-03-18T14:33:04Z",
+  "ultimo_push": "2026-11-25T22:21:37Z",
+  "tamano_kb": 6174
+ },
+ {
+  "repo": "vuejs/awesome-vue",
+  "estrellas": 73459,
+  "lenguaje": "Ninguno",
+  "rama": "master",
+  "creado": "2015-10-20T00:16:14Z",
+  "ultimo_push": "2026-11-03T16:02:10Z",
+  "tamano_kb": 13422
+ },
+ {
+  "repo": "Alishahryar1/free-claude-code",
+  "estrellas": 73188,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2026-01-28T19:02:30Z",
+  "ultimo_push": "2026-11-25T19:39:02Z",
+  "tamano_kb": 19530
+ },
+ {
+  "repo": "cathrynlavery/diagram-design",
+  "estrellas": 72951,
+  "lenguaje": "HTML",
+  "rama": "main",
+  "creado": "2026-04-16T18:01:16Z",
+  "ultimo_push": "2026-11-25T04:53:00Z",
+  "tamano_kb": 39533
+ },
+ {
+  "repo": "nektos/act",
+  "estrellas": 72792,
+  "lenguaje": "Go",
+  "rama": "main",
+  "creado": "2019-01-02T19:53:43Z",
+  "ultimo_push": "2026-11-19T16:47:03Z",
+  "tamano_kb": 19949
+ },
+ {
+  "repo": "asgeirtj/system_prompts_leaks",
+  "estrellas": 72639,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2025-05-03T02:43:56Z",
+  "ultimo_push": "2026-11-24T07:10:50Z",
+  "tamano_kb": 26407
+ },
+ {
+  "repo": "hakimel/reveal.js",
+  "estrellas": 72633,
+  "lenguaje": "JavaScript",
+  "rama": "master",
+  "creado": "2011-06-07T18:54:22Z",
+  "ultimo_push": "2026-09-30T19:38:13Z",
+  "tamano_kb": 35674
+ },
+ {
+  "repo": "moby/moby",
+  "estrellas": 72317,
+  "lenguaje": "Go",
+  "rama": "master",
+  "creado": "2013-01-18T18:10:57Z",
+  "ultimo_push": "2026-11-25T21:26:44Z",
+  "tamano_kb": 279879
+ },
+ {
+  "repo": "protocolbuffers/protobuf",
+  "estrellas": 72205,
+  "lenguaje": "C++",
+  "rama": "main",
+  "creado": "2014-08-26T15:52:15Z",
+  "ultimo_push": "2026-11-25T15:47:27Z",
+  "tamano_kb": 254568
+ },
+ {
+  "repo": "cline/cline",
+  "estrellas": 71894,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2024-07-06T07:28:10Z",
+  "ultimo_push": "2026-11-25T21:27:11Z",
+  "tamano_kb": 637624
+ },
+ {
+  "repo": "NanmiCoder/MediaCrawler",
+  "estrellas": 71793,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2023-06-09T12:14:34Z",
+  "ultimo_push": "2026-11-25T07:19:11Z",
+  "tamano_kb": 29917
+ },
+ {
+  "repo": "ansible/ansible",
+  "estrellas": 71618,
+  "lenguaje": "Python",
+  "rama": "devel",
+  "creado": "2012-03-06T14:58:02Z",
+  "ultimo_push": "2026-11-23T22:23:32Z",
+  "tamano_kb": 267246
+ },
+ {
+  "repo": "dani-garcia/vaultwarden",
+  "estrellas": 71355,
+  "lenguaje": "Rust",
+  "rama": "main",
+  "creado": "2018-02-17T22:40:20Z",
+  "ultimo_push": "2026-11-25T16:02:05Z",
+  "tamano_kb": 13798
+ },
+ {
+  "repo": "microsoft/AI-For-Beginners",
+  "estrellas": 71255,
+  "lenguaje": "Jupyter Notebook",
+  "rama": "main",
+  "creado": "2021-03-03T16:27:36Z",
+  "ultimo_push": "2026-11-15T19:46:34Z",
+  "tamano_kb": 1397934
+ },
+ {
+  "repo": "code-yeongyu/oh-my-openagent",
+  "estrellas": 71114,
+  "lenguaje": "TypeScript",
+  "rama": "dev",
+  "creado": "2025-12-03T01:40:05Z",
+  "ultimo_push": "2026-11-25T22:21:52Z",
+  "tamano_kb": 664220
+ },
+ {
+  "repo": "docling-project/docling",
+  "estrellas": 71049,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2024-07-09T07:50:26Z",
+  "ultimo_push": "2026-11-25T16:15:08Z",
+  "tamano_kb": 491789
+ },
+ {
+  "repo": "byoungd/up",
+  "estrellas": 70905,
+  "lenguaje": "JavaScript",
+  "rama": "main",
+  "creado": "2017-05-30T07:18:52Z",
+  "ultimo_push": "2026-11-25T06:56:57Z",
+  "tamano_kb": 175221
+ },
+ {
+  "repo": "jingyaogong/minimind",
+  "estrellas": 70904,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2024-07-27T04:34:12Z",
+  "ultimo_push": "2026-11-23T04:01:07Z",
+  "tamano_kb": 39567
+ },
+ {
+  "repo": "swiftlang/swift",
+  "estrellas": 70614,
+  "lenguaje": "Swift",
+  "rama": "main",
+  "creado": "2015-10-23T21:15:07Z",
+  "ultimo_push": "2026-11-25T22:12:23Z",
+  "tamano_kb": 1423151
+ },
+ {
+  "repo": "BurntSushi/ripgrep",
+  "estrellas": 70338,
+  "lenguaje": "Rust",
+  "rama": "master",
+  "creado": "2016-03-11T02:02:33Z",
+  "ultimo_push": "2026-11-24T14:57:01Z",
+  "tamano_kb": 6007
+ },
+ {
+  "repo": "expressjs/express",
+  "estrellas": 69740,
+  "lenguaje": "JavaScript",
+  "rama": "master",
+  "creado": "2009-06-26T18:56:01Z",
+  "ultimo_push": "2026-11-19T17:49:18Z",
+  "tamano_kb": 10068
+ },
+ {
+  "repo": "gorhill/uBlock",
+  "estrellas": 69672,
+  "lenguaje": "JavaScript",
+  "rama": "master",
+  "creado": "2015-04-01T17:51:11Z",
+  "ultimo_push": "2026-11-25T13:23:19Z",
+  "tamano_kb": 160429
+ },
+ {
+  "repo": "mem0ai/mem0",
+  "estrellas": 69470,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2023-06-20T08:58:36Z",
+  "ultimo_push": "2026-11-25T10:59:52Z",
+  "tamano_kb": 70199
+ },
+ {
+  "repo": "shanraisshan/claude-code-best-practice",
+  "estrellas": 69411,
+  "lenguaje": "HTML",
+  "rama": "main",
+  "creado": "2025-10-31T14:15:28Z",
+  "ultimo_push": "2026-11-25T06:34:07Z",
+  "tamano_kb": 77662
+ },
+ {
+  "repo": "LadybirdBrowser/ladybird",
+  "estrellas": 69166,
+  "lenguaje": "Rust",
+  "rama": "master",
+  "creado": "2024-05-30T09:18:10Z",
+  "ultimo_push": "2026-11-25T22:20:02Z",
+  "tamano_kb": 649891
+ },
+ {
+  "repo": "openinterpreter/openinterpreter",
+  "estrellas": 68962,
+  "lenguaje": "Rust",
+  "rama": "main",
+  "creado": "2023-07-14T07:10:44Z",
+  "ultimo_push": "2026-11-24T19:56:32Z",
+  "tamano_kb": 311145
+ },
+ {
+  "repo": "Mintplex-Labs/anything-llm",
+  "estrellas": 68637,
+  "lenguaje": "JavaScript",
+  "rama": "master",
+  "creado": "2023-06-04T02:29:14Z",
+  "ultimo_push": "2026-11-24T21:12:02Z",
+  "tamano_kb": 97750
+ },
+ {
+  "repo": "scikit-learn/scikit-learn",
+  "estrellas": 68331,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2010-08-17T09:43:38Z",
+  "ultimo_push": "2026-11-25T14:52:40Z",
+  "tamano_kb": 188363
+ },
+ {
+  "repo": "FFmpeg/FFmpeg",
+  "estrellas": 68189,
+  "lenguaje": "C",
+  "rama": "master",
+  "creado": "2011-04-14T14:12:38Z",
+  "ultimo_push": "2026-11-25T20:18:47Z",
+  "tamano_kb": 514059
+ },
+ {
+  "repo": "prometheus/prometheus",
+  "estrellas": 67889,
+  "lenguaje": "Go",
+  "rama": "main",
+  "creado": "2012-11-24T11:14:12Z",
+  "ultimo_push": "2026-11-25T13:56:05Z",
+  "tamano_kb": 297757
+ },
+ {
+  "repo": "chartjs/Chart.js",
+  "estrellas": 67824,
+  "lenguaje": "JavaScript",
+  "rama": "master",
+  "creado": "2013-03-17T23:56:36Z",
+  "ultimo_push": "2026-11-25T20:53:45Z",
+  "tamano_kb": 44532
+ },
+ {
+  "repo": "apache/echarts",
+  "estrellas": 67799,
+  "lenguaje": "TypeScript",
+  "rama": "master",
+  "creado": "2013-04-03T03:18:59Z",
+  "ultimo_push": "2026-11-25T18:39:25Z",
+  "tamano_kb": 271222
+ },
+ {
+  "repo": "labmlai/annotated_deep_learning_paper_implementations",
+  "estrellas": 67796,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2020-08-25T02:29:34Z",
+  "ultimo_push": "2026-11-02T05:57:43Z",
+  "tamano_kb": 156337
+ },
+ {
+  "repo": "sindresorhus/awesome-nodejs",
+  "estrellas": 67634,
+  "lenguaje": "Ninguno",
+  "rama": "main",
+  "creado": "2014-07-11T13:35:34Z",
+  "ultimo_push": "2026-09-02T02:11:34Z",
+  "tamano_kb": 1532
+ },
+ {
+  "repo": "bradtraversy/design-resources-for-developers",
+  "estrellas": 67464,
+  "lenguaje": "Ninguno",
+  "rama": "master",
+  "creado": "2020-05-06T14:40:35Z",
+  "ultimo_push": "2026-10-18T12:50:03Z",
+  "tamano_kb": 5330
+ },
+ {
+  "repo": "TheAlgorithms/Java",
+  "estrellas": 67337,
+  "lenguaje": "Java",
+  "rama": "master",
+  "creado": "2016-07-16T10:21:02Z",
+  "ultimo_push": "2026-11-24T18:54:49Z",
+  "tamano_kb": 7925
+ },
+ {
+  "repo": "xtekky/gpt4free",
+  "estrellas": 67106,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2023-03-29T17:00:43Z",
+  "ultimo_push": "2026-11-25T20:32:24Z",
+  "tamano_kb": 247756
+ },
+ {
+  "repo": "bilawalsidhu/gods-eye-view",
+  "estrellas": 66806,
+  "lenguaje": "JavaScript",
+  "rama": "main",
+  "creado": "2026-06-22T23:37:22Z",
+  "ultimo_push": "2026-11-25T19:49:42Z",
+  "tamano_kb": 272365
+ },
+ {
+  "repo": "meta/docusaurus",
+  "estrellas": 66802,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2017-06-20T16:13:53Z",
+  "ultimo_push": "2026-11-25T10:15:18Z",
+  "tamano_kb": 1650482
+ },
+ {
+  "repo": "ChrisTitusTech/winutil",
+  "estrellas": 66691,
+  "lenguaje": "PowerShell",
+  "rama": "main",
+  "creado": "2022-04-28T02:25:19Z",
+  "ultimo_push": "2026-11-23T08:43:17Z",
+  "tamano_kb": 19860
+ },
+ {
+  "repo": "2dust/v2rayNG",
+  "estrellas": 66562,
+  "lenguaje": "Kotlin",
+  "rama": "master",
+  "creado": "2019-05-15T02:15:31Z",
+  "ultimo_push": "2026-11-25T11:43:31Z",
+  "tamano_kb": 270846
+ },
+ {
+  "repo": "leonardomso/33-js-concepts",
+  "estrellas": 66528,
+  "lenguaje": "JavaScript",
+  "rama": "master",
+  "creado": "2018-09-04T13:27:04Z",
+  "ultimo_push": "2026-10-21T16:03:54Z",
+  "tamano_kb": 2967
+ },
+ {
+  "repo": "coollabsio/coolify",
+  "estrellas": 66461,
+  "lenguaje": "PHP",
+  "rama": "main",
+  "creado": "2021-01-25T20:54:01Z",
+  "ultimo_push": "2026-11-25T22:19:08Z",
+  "tamano_kb": 122943
+ },
+ {
+  "repo": "alacritty/alacritty",
+  "estrellas": 66298,
+  "lenguaje": "Rust",
+  "rama": "master",
+  "creado": "2016-02-18T05:02:30Z",
+  "ultimo_push": "2026-11-18T15:50:57Z",
+  "tamano_kb": 14597
+ },
+ {
+  "repo": "warpdotdev/warp",
+  "estrellas": 66141,
+  "lenguaje": "Rust",
+  "rama": "master",
+  "creado": "2021-07-08T18:48:08Z",
+  "ultimo_push": "2026-11-25T22:14:57Z",
+  "tamano_kb": 388198
+ },
+ {
+  "repo": "webpack/webpack",
+  "estrellas": 66016,
+  "lenguaje": "JavaScript",
+  "rama": "main",
+  "creado": "2012-03-10T10:08:14Z",
+  "ultimo_push": "2026-11-25T21:18:22Z",
+  "tamano_kb": 263872
+ },
+ {
+  "repo": "traefik/traefik",
+  "estrellas": 65700,
+  "lenguaje": "Go",
+  "rama": "master",
+  "creado": "2015-09-13T19:04:02Z",
+  "ultimo_push": "2026-11-25T11:04:25Z",
+  "tamano_kb": 164967
+ },
+ {
+  "repo": "termux/termux-app",
+  "estrellas": 65699,
+  "lenguaje": "Java",
+  "rama": "master",
+  "creado": "2015-10-23T09:42:46Z",
+  "ultimo_push": "2026-11-05T09:38:22Z",
+  "tamano_kb": 5292
+ },
+ {
+  "repo": "HKUDS/CLI-Anything",
+  "estrellas": 65626,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2026-03-08T13:52:57Z",
+  "ultimo_push": "2026-11-20T10:05:15Z",
+  "tamano_kb": 42161
+ },
+ {
+  "repo": "scrapy/scrapy",
+  "estrellas": 65618,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2010-02-22T02:01:14Z",
+  "ultimo_push": "2026-11-25T17:15:02Z",
+  "tamano_kb": 33785
+ },
+ {
+  "repo": "nocodb/nocodb",
+  "estrellas": 65610,
+  "lenguaje": "TypeScript",
+  "rama": "develop",
+  "creado": "2017-10-29T18:51:48Z",
+  "ultimo_push": "2026-11-25T20:03:37Z",
+  "tamano_kb": 1525221
+ },
+ {
+  "repo": "upstash/context7",
+  "estrellas": 65461,
+  "lenguaje": "TypeScript",
+  "rama": "master",
+  "creado": "2025-03-26T23:40:39Z",
+  "ultimo_push": "2026-11-25T20:33:42Z",
+  "tamano_kb": 52807
+ },
+ {
+  "repo": "chen08209/FlClash",
+  "estrellas": 65453,
+  "lenguaje": "Dart",
+  "rama": "main",
+  "creado": "2023-08-15T07:47:22Z",
+  "ultimo_push": "2026-11-25T12:20:45Z",
+  "tamano_kb": 87106
+ },
+ {
+  "repo": "ryanoasis/nerd-fonts",
+  "estrellas": 65301,
+  "lenguaje": "CSS",
+  "rama": "master",
+  "creado": "2014-12-05T04:31:17Z",
+  "ultimo_push": "2026-10-17T22:06:24Z",
+  "tamano_kb": 29350988
+ },
+ {
+  "repo": "virattt/ai-hedge-fund",
+  "estrellas": 64851,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2024-11-29T16:30:01Z",
+  "ultimo_push": "2026-11-09T19:10:00Z",
+  "tamano_kb": 4552
+ },
+ {
+  "repo": "rust-lang/rustlings",
+  "estrellas": 64791,
+  "lenguaje": "Rust",
+  "rama": "main",
+  "creado": "2015-09-15T02:25:18Z",
+  "ultimo_push": "2026-11-10T21:29:44Z",
+  "tamano_kb": 4453
+ },
+ {
+  "repo": "usememos/memos",
+  "estrellas": 64693,
+  "lenguaje": "Go",
+  "rama": "main",
+  "creado": "2021-12-08T15:30:18Z",
+  "ultimo_push": "2026-11-25T14:03:53Z",
+  "tamano_kb": 49991
+ },
+ {
+  "repo": "git/git",
+  "estrellas": 64500,
+  "lenguaje": "C",
+  "rama": "master",
+  "creado": "2008-07-23T14:21:26Z",
+  "ultimo_push": "2026-11-25T22:10:21Z",
+  "tamano_kb": 326668
+ },
+ {
+  "repo": "ghostty-org/ghostty",
+  "estrellas": 64457,
+  "lenguaje": "Zig",
+  "rama": "main",
+  "creado": "2022-03-29T17:38:26Z",
+  "ultimo_push": "2026-11-25T18:03:22Z",
+  "tamano_kb": 95924
+ },
+ {
+  "repo": "keras-team/keras",
+  "estrellas": 64451,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2015-03-28T00:35:42Z",
+  "ultimo_push": "2026-11-25T22:00:12Z",
+  "tamano_kb": 60312
+ },
+ {
+  "repo": "marktext/marktext",
+  "estrellas": 64377,
+  "lenguaje": "TypeScript",
+  "rama": "develop",
+  "creado": "2017-11-12T16:05:25Z",
+  "ultimo_push": "2026-11-25T05:35:46Z",
+  "tamano_kb": 95025
+ },
+ {
+  "repo": "tldr-pages/tldr",
+  "estrellas": 64305,
+  "lenguaje": "Markdown",
+  "rama": "main",
+  "creado": "2013-12-08T07:34:43Z",
+  "ultimo_push": "2026-11-25T21:49:04Z",
+  "tamano_kb": 69722
+ },
+ {
+  "repo": "topjohnwu/Magisk",
+  "estrellas": 64302,
+  "lenguaje": "Kotlin",
+  "rama": "master",
+  "creado": "2016-09-08T12:42:53Z",
+  "ultimo_push": "2026-11-24T06:21:30Z",
+  "tamano_kb": 65106
+ },
+ {
+  "repo": "bilibili/GPT-SoVITS",
+  "estrellas": 64259,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2024-01-14T18:05:21Z",
+  "ultimo_push": "2026-11-11T16:26:18Z",
+  "tamano_kb": 14906
+ },
+ {
+  "repo": "commaai/openpilot",
+  "estrellas": 64228,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2016-11-24T01:33:30Z",
+  "ultimo_push": "2026-11-25T22:06:53Z",
+  "tamano_kb": 1588556
+ },
+ {
+  "repo": "withastro/astro",
+  "estrellas": 64207,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2021-03-15T17:19:47Z",
+  "ultimo_push": "2026-11-25T22:18:09Z",
+  "tamano_kb": 246164
+ },
+ {
+  "repo": "jgraph/drawio-desktop",
+  "estrellas": 64158,
+  "lenguaje": "JavaScript",
+  "rama": "dev",
+  "creado": "2017-05-25T20:58:42Z",
+  "ultimo_push": "2026-11-17T19:44:13Z",
+  "tamano_kb": 3614
+ },
+ {
+  "repo": "tw93/Pake",
+  "estrellas": 64031,
+  "lenguaje": "Rust",
+  "rama": "main",
+  "creado": "2022-10-14T09:32:57Z",
+  "ultimo_push": "2026-11-25T12:54:02Z",
+  "tamano_kb": 85784
+ },
+ {
+  "repo": "BerriAI/litellm",
+  "estrellas": 63907,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2023-07-27T00:09:52Z",
+  "ultimo_push": "2026-11-25T22:22:53Z",
+  "tamano_kb": 3260699
+ },
+ {
+  "repo": "sansan0/TrendRadar",
+  "estrellas": 63876,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2025-04-28T11:42:16Z",
+  "ultimo_push": "2026-11-21T06:19:01Z",
+  "tamano_kb": 34596
+ },
+ {
+  "repo": "ultralytics/ultralytics",
+  "estrellas": 63747,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2022-09-11T16:39:45Z",
+  "ultimo_push": "2026-11-25T22:09:00Z",
+  "tamano_kb": 68325
+ },
+ {
+  "repo": "Raphire/Win11Debloat",
+  "estrellas": 63716,
+  "lenguaje": "PowerShell",
+  "rama": "master",
+  "creado": "2020-10-27T22:26:59Z",
+  "ultimo_push": "2026-11-15T16:27:00Z",
+  "tamano_kb": 3992
+ },
+ {
+  "repo": "vectorize-io/hindsight",
+  "estrellas": 63391,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2025-10-30T11:49:48Z",
+  "ultimo_push": "2026-11-25T21:00:17Z",
+  "tamano_kb": 862274
+ },
+ {
+  "repo": "socketio/socket.io",
+  "estrellas": 63262,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2010-03-11T18:24:48Z",
+  "ultimo_push": "2026-11-23T12:09:46Z",
+  "tamano_kb": 33995
+ },
+ {
+  "repo": "makeplane/plane",
+  "estrellas": 63169,
+  "lenguaje": "TypeScript",
+  "rama": "preview",
+  "creado": "2022-11-19T12:55:01Z",
+  "ultimo_push": "2026-11-25T15:08:29Z",
+  "tamano_kb": 220828
+ },
+ {
+  "repo": "youngyangyang04/leetcode-master",
+  "estrellas": 62852,
+  "lenguaje": "Shell",
+  "rama": "master",
+  "creado": "2019-12-14T12:05:42Z",
+  "ultimo_push": "2026-10-24T02:51:43Z",
+  "tamano_kb": 100545
+ },
+ {
+  "repo": "HKUDS/DeepTutor",
+  "estrellas": 62755,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2025-12-28T15:35:54Z",
+  "ultimo_push": "2026-11-24T06:57:44Z",
+  "tamano_kb": 279538
+ },
+ {
+  "repo": "penpot/penpot",
+  "estrellas": 62739,
+  "lenguaje": "Clojure",
+  "rama": "develop",
+  "creado": "2015-12-29T22:09:07Z",
+  "ultimo_push": "2026-11-25T20:44:32Z",
+  "tamano_kb": 445928
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "estrellas": 62632,
+  "lenguaje": "JavaScript",
+  "rama": "main",
+  "creado": "2026-01-15T19:45:23Z",
+  "ultimo_push": "2026-11-25T17:37:26Z",
+  "tamano_kb": 7574
+ },
+ {
+  "repo": "ayghri/i-have-adhd",
+  "estrellas": 62326,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2026-05-13T20:42:06Z",
+  "ultimo_push": "2026-11-25T18:36:20Z",
+  "tamano_kb": 591
+ },
+ {
+  "repo": "1c7/chinese-independent-developer",
+  "estrellas": 62307,
+  "lenguaje": "Ninguno",
+  "rama": "master",
+  "creado": "2017-09-21T11:08:23Z",
+  "ultimo_push": "2026-11-25T19:25:10Z",
+  "tamano_kb": 9159
+ },
+ {
+  "repo": "pi-hole/pi-hole",
+  "estrellas": 62224,
+  "lenguaje": "Shell",
+  "rama": "master",
+  "creado": "2014-06-08T15:02:55Z",
+  "ultimo_push": "2026-11-25T04:50:06Z",
+  "tamano_kb": 9384
+ },
+ {
+  "repo": "Solido/awesome-flutter",
+  "estrellas": 62031,
+  "lenguaje": "Dart",
+  "rama": "master",
+  "creado": "2017-05-07T11:45:27Z",
+  "ultimo_push": "2026-09-03T04:34:54Z",
+  "tamano_kb": 3451
+ },
+ {
+  "repo": "pathwaycom/pathway",
+  "estrellas": 61956,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2022-11-27T13:01:14Z",
+  "ultimo_push": "2026-11-25T17:33:10Z",
+  "tamano_kb": 183975
+ },
+ {
+  "repo": "sharkdp/bat",
+  "estrellas": 61506,
+  "lenguaje": "Rust",
+  "rama": "master",
+  "creado": "2018-04-21T10:52:23Z",
+  "ultimo_push": "2026-11-25T19:05:39Z",
+  "tamano_kb": 36433
+ },
+ {
+  "repo": "boykopovar/AnyPS5",
+  "estrellas": 61476,
+  "lenguaje": "C++",
+  "rama": "main",
+  "creado": "2026-08-03T21:30:25Z",
+  "ultimo_push": "2026-11-25T21:57:19Z",
+  "tamano_kb": 319721
+ },
+ {
+  "repo": "twentyhq/twenty",
+  "estrellas": 61476,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2022-12-01T13:04:40Z",
+  "ultimo_push": "2026-11-25T22:12:59Z",
+  "tamano_kb": 3301884
+ },
+ {
+  "repo": "reduxjs/redux",
+  "estrellas": 61425,
+  "lenguaje": "TypeScript",
+  "rama": "master",
+  "creado": "2015-05-29T23:53:15Z",
+  "ultimo_push": "2026-11-24T01:27:39Z",
+  "tamano_kb": 35720
+ },
+ {
+  "repo": "lodash/lodash",
+  "estrellas": 61374,
+  "lenguaje": "JavaScript",
+  "rama": "main",
+  "creado": "2012-04-07T04:11:46Z",
+  "ultimo_push": "2026-10-01T23:04:09Z",
+  "tamano_kb": 49744
+ },
+ {
+  "repo": "FuelLabs/sway",
+  "estrellas": 61326,
+  "lenguaje": "Rust",
+  "rama": "master",
+  "creado": "2021-01-19T20:54:33Z",
+  "ultimo_push": "2026-11-25T05:19:59Z",
+  "tamano_kb": 120174
+ },
+ {
+  "repo": "jamiepine/voicebox",
+  "estrellas": 61315,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2026-01-25T12:27:03Z",
+  "ultimo_push": "2026-11-25T07:07:17Z",
+  "tamano_kb": 102906
+ },
+ {
+  "repo": "rclone/rclone",
+  "estrellas": 61272,
+  "lenguaje": "Go",
+  "rama": "master",
+  "creado": "2014-03-16T16:19:57Z",
+  "ultimo_push": "2026-11-25T12:32:58Z",
+  "tamano_kb": 260231
+ },
+ {
+  "repo": "crewAIInc/crewAI",
+  "estrellas": 61263,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2023-10-27T03:26:59Z",
+  "ultimo_push": "2026-11-25T22:20:09Z",
+  "tamano_kb": 309649
+ },
+ {
+  "repo": "nuxt/nuxt",
+  "estrellas": 61099,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2016-10-26T11:18:47Z",
+  "ultimo_push": "2026-11-25T21:30:27Z",
+  "tamano_kb": 164576
+ },
+ {
+  "repo": "Nutlope/hallmark",
+  "estrellas": 61058,
+  "lenguaje": "CSS",
+  "rama": "main",
+  "creado": "2026-04-27T20:47:10Z",
+  "ultimo_push": "2026-11-11T11:56:16Z",
+  "tamano_kb": 233523
+ },
+ {
+  "repo": "Gathin23/cleanyourtv",
+  "estrellas": 60995,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2026-10-17T08:12:35Z",
+  "ultimo_push": "2026-11-24T10:17:51Z",
+  "tamano_kb": 101482
+ },
+ {
+  "repo": "starship/starship",
+  "estrellas": 60912,
+  "lenguaje": "Rust",
+  "rama": "main",
+  "creado": "2019-04-02T03:23:12Z",
+  "ultimo_push": "2026-11-25T11:54:16Z",
+  "tamano_kb": 47666
+ },
+ {
+  "repo": "karpathy/nanochat",
+  "estrellas": 60886,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2025-10-13T13:46:35Z",
+  "ultimo_push": "2026-09-07T20:06:43Z",
+  "tamano_kb": 2520
+ },
+ {
+  "repo": "h5bp/Front-end-Developer-Interview-Questions",
+  "estrellas": 60837,
+  "lenguaje": "Nunjucks",
+  "rama": "main",
+  "creado": "2012-02-09T23:34:10Z",
+  "ultimo_push": "2026-11-13T18:02:43Z",
+  "tamano_kb": 6132
+ },
+ {
+  "repo": "rust-unofficial/awesome-rust",
+  "estrellas": 60812,
+  "lenguaje": "Rust",
+  "rama": "main",
+  "creado": "2014-07-17T10:45:10Z",
+  "ultimo_push": "2026-11-24T12:09:48Z",
+  "tamano_kb": 10072
+ },
+ {
+  "repo": "MemPalace/mempalace",
+  "estrellas": 60697,
+  "lenguaje": "Python",
+  "rama": "develop",
+  "creado": "2026-04-05T01:12:07Z",
+  "ultimo_push": "2026-11-25T20:44:43Z",
+  "tamano_kb": 34474
+ },
+ {
+  "repo": "spring-projects/spring-framework",
+  "estrellas": 60329,
+  "lenguaje": "Java",
+  "rama": "main",
+  "creado": "2010-12-08T04:04:45Z",
+  "ultimo_push": "2026-11-25T15:48:50Z",
+  "tamano_kb": 258121
+ },
+ {
+  "repo": "jquery/jquery",
+  "estrellas": 60159,
+  "lenguaje": "JavaScript",
+  "rama": "main",
+  "creado": "2009-04-03T15:20:14Z",
+  "ultimo_push": "2026-11-17T19:00:49Z",
+  "tamano_kb": 36835
+ },
+ {
+  "repo": "meilisearch/meilisearch",
+  "estrellas": 60006,
+  "lenguaje": "Rust",
+  "rama": "main",
+  "creado": "2018-04-23T11:45:28Z",
+  "ultimo_push": "2026-11-25T17:10:05Z",
+  "tamano_kb": 93154
+ },
+ {
+  "repo": "bojieli/ai-agent-book",
+  "estrellas": 59937,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2025-09-09T02:41:44Z",
+  "ultimo_push": "2026-11-25T07:37:28Z",
+  "tamano_kb": 811957
+ },
+ {
+  "repo": "jellyfin/jellyfin",
+  "estrellas": 59761,
+  "lenguaje": "C#",
+  "rama": "master",
+  "creado": "2018-12-09T06:36:45Z",
+  "ultimo_push": "2026-11-25T08:50:46Z",
+  "tamano_kb": 79620
+ },
+ {
+  "repo": "emilkowalski/skills",
+  "estrellas": 59556,
+  "lenguaje": "Markdown",
+  "rama": "main",
+  "creado": "2026-03-16T13:52:31Z",
+  "ultimo_push": "2026-11-15T12:42:50Z",
+  "tamano_kb": 342
+ },
+ {
+  "repo": "router-for-me/CLIProxyAPI",
+  "estrellas": 59472,
+  "lenguaje": "Go",
+  "rama": "main",
+  "creado": "2025-07-01T19:43:27Z",
+  "ultimo_push": "2026-11-25T14:54:06Z",
+  "tamano_kb": 60551
+ },
+ {
+  "repo": "ChromeDevTools/chrome-devtools-mcp",
+  "estrellas": 59342,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2025-09-11T10:39:55Z",
+  "ultimo_push": "2026-11-25T18:41:45Z",
+  "tamano_kb": 14156
+ },
+ {
+  "repo": "go-gitea/gitea",
+  "estrellas": 59255,
+  "lenguaje": "Go",
+  "rama": "main",
+  "creado": "2016-11-01T02:13:26Z",
+  "ultimo_push": "2026-11-25T15:57:59Z",
+  "tamano_kb": 373705
+ },
+ {
+  "repo": "rails/rails",
+  "estrellas": 59125,
+  "lenguaje": "Ruby",
+  "rama": "main",
+  "creado": "2008-04-11T02:19:47Z",
+  "ultimo_push": "2026-11-25T20:39:16Z",
+  "tamano_kb": 297031
+ },
+ {
+  "repo": "FoundationAgents/OpenManus",
+  "estrellas": 59033,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2025-03-06T14:08:14Z",
+  "ultimo_push": "2026-11-02T08:38:21Z",
+  "tamano_kb": 4665
+ },
+ {
+  "repo": "pmndrs/zustand",
+  "estrellas": 58996,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2019-04-09T09:10:06Z",
+  "ultimo_push": "2026-11-23T18:43:04Z",
+  "tamano_kb": 8251
+ },
+ {
+  "repo": "hesreallyhim/awesome-claude-code",
+  "estrellas": 58804,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2025-04-19T20:55:59Z",
+  "ultimo_push": "2026-11-25T21:06:13Z",
+  "tamano_kb": 37022
+ },
+ {
+  "repo": "agalwood/Motrix",
+  "estrellas": 58802,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2018-12-18T11:45:05Z",
+  "ultimo_push": "2026-11-25T22:20:06Z",
+  "tamano_kb": 106963
+ },
+ {
+  "repo": "pathwaycom/serviette",
+  "estrellas": 58675,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2023-07-19T08:43:37Z",
+  "ultimo_push": "2026-11-10T17:46:00Z",
+  "tamano_kb": 67886
+ },
+ {
+  "repo": "wasabeef/awesome-android-ui",
+  "estrellas": 58673,
+  "lenguaje": "Ninguno",
+  "rama": "master",
+  "creado": "2014-12-24T01:45:03Z",
+  "ultimo_push": "2026-06-05T05:39:52Z",
+  "tamano_kb": 871747
+ },
+ {
+  "repo": "appwrite/appwrite",
+  "estrellas": 58630,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2019-04-08T16:36:25Z",
+  "ultimo_push": "2026-11-25T22:22:10Z",
+  "tamano_kb": 1220571
+ },
+ {
+  "repo": "Imbad0202/academic-research-skills",
+  "estrellas": 58553,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2026-02-26T06:31:01Z",
+  "ultimo_push": "2026-11-25T16:51:19Z",
+  "tamano_kb": 25103
+ },
+ {
+  "repo": "K-Dense-AI/scientific-agent-skills",
+  "estrellas": 58463,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2025-10-19T20:54:15Z",
+  "ultimo_push": "2026-11-23T09:18:27Z",
+  "tamano_kb": 471514
+ },
+ {
+  "repo": "tashfeenahmed/freellmapi",
+  "estrellas": 58334,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2026-04-21T13:38:59Z",
+  "ultimo_push": "2026-11-25T09:30:27Z",
+  "tamano_kb": 33174
+ },
+ {
+  "repo": "ultralytics/yolov5",
+  "estrellas": 58311,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2020-05-18T03:45:11Z",
+  "ultimo_push": "2026-11-23T18:45:54Z",
+  "tamano_kb": 18009
+ },
+ {
+  "repo": "bannedbook/fanqiang",
+  "estrellas": 58253,
+  "lenguaje": "Kotlin",
+  "rama": "master",
+  "creado": "2015-01-14T00:34:25Z",
+  "ultimo_push": "2026-11-22T01:04:19Z",
+  "tamano_kb": 754478
+ },
+ {
+  "repo": "multica-ai/multica",
+  "estrellas": 57917,
+  "lenguaje": "Go",
+  "rama": "main",
+  "creado": "2026-01-13T17:59:46Z",
+  "ultimo_push": "2026-11-25T17:56:02Z",
+  "tamano_kb": 257919
+ },
+ {
+  "repo": "Textualize/rich",
+  "estrellas": 57881,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2019-11-10T15:28:09Z",
+  "ultimo_push": "2026-11-13T17:46:06Z",
+  "tamano_kb": 50673
+ },
+ {
+  "repo": "h5bp/html5-boilerplate",
+  "estrellas": 57702,
+  "lenguaje": "JavaScript",
+  "rama": "main",
+  "creado": "2010-01-24T18:03:24Z",
+  "ultimo_push": "2026-11-17T17:09:02Z",
+  "tamano_kb": 22813
+ },
+ {
+  "repo": "zylon-ai/private-gpt",
+  "estrellas": 57653,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2023-05-02T09:15:31Z",
+  "ultimo_push": "2026-11-25T10:32:39Z",
+  "tamano_kb": 226994
+ },
+ {
+  "repo": "deepfakes/faceswap",
+  "estrellas": 57634,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2017-12-19T09:44:13Z",
+  "ultimo_push": "2026-08-05T11:39:37Z",
+  "tamano_kb": 205378
+ },
+ {
+  "repo": "microsoft/VibeVoice",
+  "estrellas": 57549,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2025-08-25T13:24:01Z",
+  "ultimo_push": "2026-10-08T05:29:29Z",
+  "tamano_kb": 216545
+ },
+ {
+  "repo": "typst/typst",
+  "estrellas": 57417,
+  "lenguaje": "Rust",
+  "rama": "main",
+  "creado": "2019-09-24T21:41:56Z",
+  "ultimo_push": "2026-11-24T16:51:16Z",
+  "tamano_kb": 143045
+ },
+ {
+  "repo": "laurent22/joplin",
+  "estrellas": 57357,
+  "lenguaje": "TypeScript",
+  "rama": "dev",
+  "creado": "2017-01-16T21:49:41Z",
+  "ultimo_push": "2026-11-25T21:27:40Z",
+  "tamano_kb": 672781
+ },
+ {
+  "repo": "Zie619/n8n-workflows",
+  "estrellas": 57318,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2025-05-14T08:43:59Z",
+  "ultimo_push": "2026-06-24T14:16:03Z",
+  "tamano_kb": 52547
+ },
+ {
+  "repo": "freqtrade/freqtrade",
+  "estrellas": 57267,
+  "lenguaje": "Python",
+  "rama": "develop",
+  "creado": "2017-05-17T23:48:53Z",
+  "ultimo_push": "2026-11-25T10:21:37Z",
+  "tamano_kb": 833134
+ },
+ {
+  "repo": "firstcontributions/first-contributions",
+  "estrellas": 56997,
+  "lenguaje": "Ninguno",
+  "rama": "main",
+  "creado": "2016-09-20T14:35:09Z",
+  "ultimo_push": "2026-11-25T20:56:09Z",
+  "tamano_kb": 56979
+ },
+ {
+  "repo": "aaif-goose/goose",
+  "estrellas": 56992,
+  "lenguaje": "Rust",
+  "rama": "main",
+  "creado": "2024-08-23T19:03:36Z",
+  "ultimo_push": "2026-11-25T14:09:59Z",
+  "tamano_kb": 1000709
+ },
+ {
+  "repo": "ageitgey/face_recognition",
+  "estrellas": 56925,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2017-03-03T21:52:39Z",
+  "ultimo_push": "2026-06-25T11:12:50Z",
+  "tamano_kb": 103973
+ },
+ {
+  "repo": "soimort/you-get",
+  "estrellas": 56850,
+  "lenguaje": "Python",
+  "rama": "develop",
+  "creado": "2012-08-20T15:53:36Z",
+  "ultimo_push": "2026-11-15T17:47:42Z",
+  "tamano_kb": 3576
+ },
+ {
+  "repo": "FuelLabs/fuel-core",
+  "estrellas": 56735,
+  "lenguaje": "Rust",
+  "rama": "master",
+  "creado": "2020-08-27T21:12:14Z",
+  "ultimo_push": "2026-11-22T00:20:23Z",
+  "tamano_kb": 911941
+ },
+ {
+  "repo": "remix-run/react-router",
+  "estrellas": 56650,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2014-05-16T22:22:51Z",
+  "ultimo_push": "2026-11-24T21:26:45Z",
+  "tamano_kb": 48614
+ },
+ {
+  "repo": "alibaba/open-code-review",
+  "estrellas": 56338,
+  "lenguaje": "Go",
+  "rama": "main",
+  "creado": "2026-05-18T02:16:36Z",
+  "ultimo_push": "2026-11-25T14:11:08Z",
+  "tamano_kb": 58469
+ },
+ {
+  "repo": "PowerShell/PowerShell",
+  "estrellas": 56304,
+  "lenguaje": "C#",
+  "rama": "master",
+  "creado": "2016-01-13T23:41:35Z",
+  "ultimo_push": "2026-11-25T07:33:00Z",
+  "tamano_kb": 111606
+ },
+ {
+  "repo": "odoo/odoo",
+  "estrellas": 56098,
+  "lenguaje": "Python",
+  "rama": "20.0",
+  "creado": "2014-05-13T15:38:58Z",
+  "ultimo_push": "2026-11-25T21:58:36Z",
+  "tamano_kb": 18625627
+ },
+ {
+  "repo": "WerWolv/ImHex",
+  "estrellas": 56053,
+  "lenguaje": "C++",
+  "rama": "master",
+  "creado": "2020-11-10T14:27:00Z",
+  "ultimo_push": "2026-11-25T22:06:08Z",
+  "tamano_kb": 53524
+ },
+ {
+  "repo": "gatsbyjs/gatsby",
+  "estrellas": 55919,
+  "lenguaje": "JavaScript",
+  "rama": "master",
+  "creado": "2015-05-21T22:43:05Z",
+  "ultimo_push": "2026-11-25T22:20:05Z",
+  "tamano_kb": 1151869
+ },
+ {
+  "repo": "TryGhost/Ghost",
+  "estrellas": 55907,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2013-05-04T11:09:13Z",
+  "ultimo_push": "2026-11-25T22:19:43Z",
+  "tamano_kb": 647032
+ },
+ {
+  "repo": "ngosang/trackerslist",
+  "estrellas": 55798,
+  "lenguaje": "Ninguno",
+  "rama": "master",
+  "creado": "2016-04-24T11:57:57Z",
+  "ultimo_push": "2026-11-24T23:09:31Z",
+  "tamano_kb": 7437
+ },
+ {
+  "repo": "bmad-code-org/BMAD-METHOD",
+  "estrellas": 55744,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2025-04-13T14:54:25Z",
+  "ultimo_push": "2026-11-25T22:21:46Z",
+  "tamano_kb": 57143
+ },
+ {
+  "repo": "azl397985856/leetcode",
+  "estrellas": 55703,
+  "lenguaje": "JavaScript",
+  "rama": "master",
+  "creado": "2018-03-30T09:13:51Z",
+  "ultimo_push": "2026-11-24T11:12:48Z",
+  "tamano_kb": 146188
+ },
+ {
+  "repo": "lyswhut/lx-music-desktop",
+  "estrellas": 55677,
+  "lenguaje": "TypeScript",
+  "rama": "master",
+  "creado": "2019-08-14T14:31:08Z",
+  "ultimo_push": "2026-11-23T01:36:56Z",
+  "tamano_kb": 92457
+ },
+ {
+  "repo": "ggml-org/whisper.cpp",
+  "estrellas": 55519,
+  "lenguaje": "C++",
+  "rama": "master",
+  "creado": "2022-09-25T18:26:37Z",
+  "ultimo_push": "2026-11-25T17:23:28Z",
+  "tamano_kb": 50529
+ },
+ {
+  "repo": "romkatv/powerlevel10k",
+  "estrellas": 55395,
+  "lenguaje": "Shell",
+  "rama": "master",
+  "creado": "2019-02-24T19:09:45Z",
+  "ultimo_push": "2026-11-19T07:08:12Z",
+  "tamano_kb": 72038
+ },
+ {
+  "repo": "anthropics/claude-cookbooks",
+  "estrellas": 55226,
+  "lenguaje": "Jupyter Notebook",
+  "rama": "main",
+  "creado": "2023-08-15T20:23:51Z",
+  "ultimo_push": "2026-11-20T22:16:45Z",
+  "tamano_kb": 231699
+ },
+ {
+  "repo": "vuejs/core",
+  "estrellas": 55128,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2018-06-12T13:49:36Z",
+  "ultimo_push": "2026-11-25T16:21:10Z",
+  "tamano_kb": 49727
+ },
+ {
+  "repo": "Yuan1z0825/nature-skills",
+  "estrellas": 55043,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2026-04-24T03:11:46Z",
+  "ultimo_push": "2026-11-25T07:02:42Z",
+  "tamano_kb": 45362
+ },
+ {
+  "repo": "psf/requests",
+  "estrellas": 54763,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2011-02-13T18:38:17Z",
+  "ultimo_push": "2026-11-02T16:55:12Z",
+  "tamano_kb": 13640
+ },
+ {
+  "repo": "wagoodman/dive",
+  "estrellas": 54762,
+  "lenguaje": "Go",
+  "rama": "main",
+  "creado": "2018-05-13T15:44:01Z",
+  "ultimo_push": "2026-11-19T22:48:03Z",
+  "tamano_kb": 7303
+ },
+ {
+  "repo": "chinese-poetry/chinese-poetry",
+  "estrellas": 54568,
+  "lenguaje": "JavaScript",
+  "rama": "master",
+  "creado": "2016-09-02T03:32:25Z",
+  "ultimo_push": "2026-06-17T01:56:08Z",
+  "tamano_kb": 227208
+ },
+ {
+  "repo": "google/material-design-icons",
+  "estrellas": 54369,
+  "lenguaje": "Ninguno",
+  "rama": "master",
+  "creado": "2014-10-08T18:01:28Z",
+  "ultimo_push": "2026-10-23T02:18:57Z",
+  "tamano_kb": 5170545
+ },
+ {
+  "repo": "dockur/windows",
+  "estrellas": 54282,
+  "lenguaje": "Shell",
+  "rama": "master",
+  "creado": "2024-01-14T13:09:40Z",
+  "ultimo_push": "2026-11-13T20:16:49Z",
+  "tamano_kb": 2405
+ },
+ {
+  "repo": "mozilla/pdf.js",
+  "estrellas": 54188,
+  "lenguaje": "JavaScript",
+  "rama": "master",
+  "creado": "2011-04-26T06:32:03Z",
+  "ultimo_push": "2026-11-25T21:43:06Z",
+  "tamano_kb": 228895
+ },
+ {
+  "repo": "vsouza/awesome-ios",
+  "estrellas": 54107,
+  "lenguaje": "Swift",
+  "rama": "master",
+  "creado": "2014-07-10T16:03:45Z",
+  "ultimo_push": "2026-08-27T19:34:29Z",
+  "tamano_kb": 17206
+ },
+ {
+  "repo": "VoltAgent/awesome-openclaw-skills",
+  "estrellas": 53986,
+  "lenguaje": "Ninguno",
+  "rama": "main",
+  "creado": "2026-01-25T09:22:32Z",
+  "ultimo_push": "2026-11-18T14:56:54Z",
+  "tamano_kb": 2658
+ },
+ {
+  "repo": "vercel-labs/agent-browser",
+  "estrellas": 53967,
+  "lenguaje": "Rust",
+  "rama": "main",
+  "creado": "2026-01-11T05:38:15Z",
+  "ultimo_push": "2026-11-25T21:55:37Z",
+  "tamano_kb": 40802
+ },
+ {
+  "repo": "CherryHQ/cherry-studio",
+  "estrellas": 53878,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2024-05-24T01:56:26Z",
+  "ultimo_push": "2026-11-25T22:05:36Z",
+  "tamano_kb": 921732
+ },
+ {
+  "repo": "elder-plinius/CL4R1T4S",
+  "estrellas": 53819,
+  "lenguaje": "Ninguno",
+  "rama": "main",
+  "creado": "2025-03-04T20:03:16Z",
+  "ultimo_push": "2026-11-09T23:48:58Z",
+  "tamano_kb": 2640
+ },
+ {
+  "repo": "expo/expo",
+  "estrellas": 53779,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2016-08-15T17:14:25Z",
+  "ultimo_push": "2026-11-25T22:22:17Z",
+  "tamano_kb": 3896850
+ },
+ {
+  "repo": "obsidianmd/obsidian-skills",
+  "estrellas": 53762,
+  "lenguaje": "Shell",
+  "rama": "main",
+  "creado": "2026-01-02T21:45:11Z",
+  "ultimo_push": "2026-11-25T20:12:50Z",
+  "tamano_kb": 193
+ },
+ {
+  "repo": "JetBrains/kotlin",
+  "estrellas": 53706,
+  "lenguaje": "Kotlin",
+  "rama": "master",
+  "creado": "2012-02-13T17:29:58Z",
+  "ultimo_push": "2026-11-25T22:23:19Z",
+  "tamano_kb": 4398322
+ },
+ {
+  "repo": "poteto/hiring-without-whiteboards",
+  "estrellas": 53665,
+  "lenguaje": "JavaScript",
+  "rama": "main",
+  "creado": "2017-03-15T05:09:01Z",
+  "ultimo_push": "2026-11-14T18:10:15Z",
+  "tamano_kb": 3479
+ },
+ {
+  "repo": "JustVugg/colibri",
+  "estrellas": 53474,
+  "lenguaje": "C",
+  "rama": "main",
+  "creado": "2026-07-01T12:27:49Z",
+  "ultimo_push": "2026-11-25T21:44:34Z",
+  "tamano_kb": 58785
+ },
+ {
+  "repo": "dkhamsing/open-source-ios-apps",
+  "estrellas": 53468,
+  "lenguaje": "Ninguno",
+  "rama": "master",
+  "creado": "2015-01-26T23:32:34Z",
+  "ultimo_push": "2026-11-25T16:11:05Z",
+  "tamano_kb": 40117
+ },
+ {
+  "repo": "jesseduffield/lazydocker",
+  "estrellas": 53444,
+  "lenguaje": "Go",
+  "rama": "master",
+  "creado": "2019-05-18T08:53:50Z",
+  "ultimo_push": "2026-11-15T00:20:12Z",
+  "tamano_kb": 30202
+ },
+ {
+  "repo": "upscayl/upscayl",
+  "estrellas": 53231,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2022-07-30T17:19:20Z",
+  "ultimo_push": "2026-11-20T19:51:43Z",
+  "tamano_kb": 568411
+ },
+ {
+  "repo": "run-llama/llama_index",
+  "estrellas": 53007,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2022-11-02T04:24:54Z",
+  "ultimo_push": "2026-11-25T22:19:25Z",
+  "tamano_kb": 540691
+ },
+ {
+  "repo": "herdrdev/herdr",
+  "estrellas": 52854,
+  "lenguaje": "Rust",
+  "rama": "master",
+  "creado": "2026-03-27T17:54:33Z",
+  "ultimo_push": "2026-11-19T22:15:19Z",
+  "tamano_kb": 50888
+ },
+ {
+  "repo": "ionic-team/ionic-framework",
+  "estrellas": 52768,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2013-08-20T23:06:02Z",
+  "ultimo_push": "2026-11-25T19:28:02Z",
+  "tamano_kb": 1966461
+ },
+ {
+  "repo": "DavidHDev/react-bits",
+  "estrellas": 52698,
+  "lenguaje": "JavaScript",
+  "rama": "main",
+  "creado": "2024-08-06T06:54:54Z",
+  "ultimo_push": "2026-11-24T10:47:33Z",
+  "tamano_kb": 450597
+ },
+ {
+  "repo": "etcd-io/etcd",
+  "estrellas": 52652,
+  "lenguaje": "Go",
+  "rama": "main",
+  "creado": "2013-07-06T21:57:21Z",
+  "ultimo_push": "2026-11-24T21:26:41Z",
+  "tamano_kb": 103040
+ },
+ {
+  "repo": "dbeaver/dbeaver",
+  "estrellas": 52538,
+  "lenguaje": "Java",
+  "rama": "devel",
+  "creado": "2015-10-21T08:26:28Z",
+  "ultimo_push": "2026-11-25T16:51:39Z",
+  "tamano_kb": 261870
+ },
+ {
+  "repo": "QuantumNous/new-api",
+  "estrellas": 52527,
+  "lenguaje": "Go",
+  "rama": "main",
+  "creado": "2023-11-10T19:33:36Z",
+  "ultimo_push": "2026-11-25T16:29:18Z",
+  "tamano_kb": 99338
+ },
+ {
+  "repo": "prettier/prettier",
+  "estrellas": 52447,
+  "lenguaje": "JavaScript",
+  "rama": "main",
+  "creado": "2016-11-29T17:13:37Z",
+  "ultimo_push": "2026-11-25T19:34:32Z",
+  "tamano_kb": 184860
+ },
+ {
+  "repo": "KeygraphHQ/shannon",
+  "estrellas": 52308,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2025-09-27T01:51:47Z",
+  "ultimo_push": "2026-11-25T20:51:49Z",
+  "tamano_kb": 97757
+ },
+ {
+  "repo": "apple/container",
+  "estrellas": 52072,
+  "lenguaje": "Swift",
+  "rama": "main",
+  "creado": "2025-05-30T21:26:05Z",
+  "ultimo_push": "2026-11-13T12:58:29Z",
+  "tamano_kb": 11868
+ },
+ {
+  "repo": "skylot/jadx",
+  "estrellas": 52006,
+  "lenguaje": "Java",
+  "rama": "master",
+  "creado": "2013-03-18T17:08:21Z",
+  "ultimo_push": "2026-11-25T22:02:06Z",
+  "tamano_kb": 26645
+ },
+ {
+  "repo": "google/guava",
+  "estrellas": 51930,
+  "lenguaje": "Java",
+  "rama": "master",
+  "creado": "2014-05-29T16:23:17Z",
+  "ultimo_push": "2026-11-25T20:44:34Z",
+  "tamano_kb": 1443675
+ },
+ {
+  "repo": "jekyll/jekyll",
+  "estrellas": 51799,
+  "lenguaje": "Ruby",
+  "rama": "master",
+  "creado": "2008-10-20T06:29:03Z",
+  "ultimo_push": "2026-10-13T18:44:40Z",
+  "tamano_kb": 71705
+ },
+ {
+  "repo": "moeru-ai/airi",
+  "estrellas": 51767,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2024-12-01T16:33:36Z",
+  "ultimo_push": "2026-11-25T20:34:58Z",
+  "tamano_kb": 649711
+ },
+ {
+  "repo": "roboflow/supervision",
+  "estrellas": 51723,
+  "lenguaje": "Python",
+  "rama": "develop",
+  "creado": "2022-11-28T14:08:44Z",
+  "ultimo_push": "2026-11-25T22:19:45Z",
+  "tamano_kb": 4982612
+ },
+ {
+  "repo": "charlax/professional-programming",
+  "estrellas": 51702,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2015-11-07T05:07:52Z",
+  "ultimo_push": "2026-11-25T10:22:23Z",
+  "tamano_kb": 5097
+ },
+ {
+  "repo": "tldraw/tldraw",
+  "estrellas": 51593,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2021-05-09T11:48:37Z",
+  "ultimo_push": "2026-11-25T18:07:07Z",
+  "tamano_kb": 1681463
+ },
+ {
+  "repo": "serhii-londar/open-source-mac-os-apps",
+  "estrellas": 51552,
+  "lenguaje": "Ninguno",
+  "rama": "master",
+  "creado": "2017-11-03T02:35:33Z",
+  "ultimo_push": "2026-11-25T10:08:38Z",
+  "tamano_kb": 9089
+ },
+ {
+  "repo": "astral-sh/ruff",
+  "estrellas": 51534,
+  "lenguaje": "Rust",
+  "rama": "main",
+  "creado": "2022-08-09T17:17:44Z",
+  "ultimo_push": "2026-11-25T22:09:16Z",
+  "tamano_kb": 244787
+ },
+ {
+  "repo": "DefinitelyTyped/DefinitelyTyped",
+  "estrellas": 51489,
+  "lenguaje": "TypeScript",
+  "rama": "master",
+  "creado": "2012-10-05T16:39:45Z",
+  "ultimo_push": "2026-11-25T19:50:46Z",
+  "tamano_kb": 836713
+ },
+ {
+  "repo": "ethereum/go-ethereum",
+  "estrellas": 51483,
+  "lenguaje": "Go",
+  "rama": "master",
+  "creado": "2013-12-26T13:05:46Z",
+  "ultimo_push": "2026-11-25T13:44:24Z",
+  "tamano_kb": 242429
+ },
+ {
+  "repo": "justjavac/wechat-miniapp-radar",
+  "estrellas": 51139,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2016-09-22T20:04:48Z",
+  "ultimo_push": "2026-11-11T05:55:32Z",
+  "tamano_kb": 1590
+ },
+ {
+  "repo": "lukasz-madon/awesome-remote-job",
+  "estrellas": 51137,
+  "lenguaje": "Ninguno",
+  "rama": "master",
+  "creado": "2015-01-02T00:31:34Z",
+  "ultimo_push": "2026-09-21T15:00:51Z",
+  "tamano_kb": 1205
+ },
+ {
+  "repo": "ClickHouse/ClickHouse",
+  "estrellas": 51134,
+  "lenguaje": "C++",
+  "rama": "master",
+  "creado": "2016-06-02T08:28:18Z",
+  "ultimo_push": "2026-11-25T22:18:20Z",
+  "tamano_kb": 17144587
+ },
+ {
+  "repo": "chenglou/pretext",
+  "estrellas": 51103,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2026-03-07T21:06:28Z",
+  "ultimo_push": "2026-11-25T07:02:18Z",
+  "tamano_kb": 101407
+ },
+ {
+  "repo": "cypress-io/cypress",
+  "estrellas": 51039,
+  "lenguaje": "TypeScript",
+  "rama": "develop",
+  "creado": "2015-03-04T00:46:28Z",
+  "ultimo_push": "2026-11-25T22:07:40Z",
+  "tamano_kb": 596476
+ },
+ {
+  "repo": "nlohmann/json",
+  "estrellas": 50985,
+  "lenguaje": "C++",
+  "rama": "develop",
+  "creado": "2013-07-04T08:47:49Z",
+  "ultimo_push": "2026-11-25T22:12:26Z",
+  "tamano_kb": 328325
+ },
+ {
+  "repo": "team-spotube/spotube",
+  "estrellas": 50946,
+  "lenguaje": "Kotlin",
+  "rama": "master",
+  "creado": "2021-02-14T03:17:58Z",
+  "ultimo_push": "2026-11-21T07:03:27Z",
+  "tamano_kb": 166485
+ },
+ {
+  "repo": "huginn/huginn",
+  "estrellas": 50642,
+  "lenguaje": "Ruby",
+  "rama": "master",
+  "creado": "2013-03-10T06:00:31Z",
+  "ultimo_push": "2026-11-25T17:52:57Z",
+  "tamano_kb": 12269
+ },
+ {
+  "repo": "TanStack/query",
+  "estrellas": 50641,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2019-09-10T19:23:58Z",
+  "ultimo_push": "2026-11-25T10:32:27Z",
+  "tamano_kb": 149393
+ },
+ {
+  "repo": "mastodon/mastodon",
+  "estrellas": 50640,
+  "lenguaje": "Ruby",
+  "rama": "main",
+  "creado": "2016-02-22T15:01:25Z",
+  "ultimo_push": "2026-11-25T17:14:45Z",
+  "tamano_kb": 475003
+ },
+ {
+  "repo": "MHSanaei/3x-ui",
+  "estrellas": 50638,
+  "lenguaje": "Go",
+  "rama": "main",
+  "creado": "2023-02-09T19:16:57Z",
+  "ultimo_push": "2026-11-25T16:24:31Z",
+  "tamano_kb": 84574
+ },
+ {
+  "repo": "pandas-dev/pandas",
+  "estrellas": 50637,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2010-08-24T01:37:33Z",
+  "ultimo_push": "2026-11-25T17:15:39Z",
+  "tamano_kb": 426988
+ },
+ {
+  "repo": "tmux/tmux",
+  "estrellas": 50585,
+  "lenguaje": "C",
+  "rama": "master",
+  "creado": "2015-06-03T23:32:55Z",
+  "ultimo_push": "2026-11-25T17:48:34Z",
+  "tamano_kb": 27020
+ },
+ {
+  "repo": "microsoft/qlib",
+  "estrellas": 50578,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2020-08-14T06:46:00Z",
+  "ultimo_push": "2026-11-04T22:48:24Z",
+  "tamano_kb": 18503
+ },
+ {
+  "repo": "mudler/LocalAI",
+  "estrellas": 50542,
+  "lenguaje": "Go",
+  "rama": "master",
+  "creado": "2023-03-18T22:58:02Z",
+  "ultimo_push": "2026-11-25T22:11:23Z",
+  "tamano_kb": 265493
+ },
+ {
+  "repo": "metabase/metabase",
+  "estrellas": 50536,
+  "lenguaje": "Clojure",
+  "rama": "master",
+  "creado": "2015-02-02T19:25:47Z",
+  "ultimo_push": "2026-11-25T22:19:37Z",
+  "tamano_kb": 2604452
+ },
+ {
+  "repo": "AlistGo/alist",
+  "estrellas": 50495,
+  "lenguaje": "Go",
+  "rama": "main",
+  "creado": "2020-12-23T17:40:29Z",
+  "ultimo_push": "2026-10-21T10:37:43Z",
+  "tamano_kb": 6916
+ },
+ {
+  "repo": "Homebrew/brew",
+  "estrellas": 50438,
+  "lenguaje": "Ruby",
+  "rama": "main",
+  "creado": "2016-03-06T05:08:38Z",
+  "ultimo_push": "2026-11-25T21:55:55Z",
+  "tamano_kb": 135407
+ },
+ {
+  "repo": "calcom/cal.diy",
+  "estrellas": 50394,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2021-03-22T13:47:42Z",
+  "ultimo_push": "2026-11-13T19:35:07Z",
+  "tamano_kb": 1161986
+ },
+ {
+  "repo": "x64dbg/x64dbg",
+  "estrellas": 50391,
+  "lenguaje": "C++",
+  "rama": "development",
+  "creado": "2015-04-11T20:48:23Z",
+  "ultimo_push": "2026-11-22T15:39:51Z",
+  "tamano_kb": 65379
+ },
+ {
+  "repo": "hashicorp/terraform",
+  "estrellas": 50329,
+  "lenguaje": "Go",
+  "rama": "main",
+  "creado": "2014-03-13T22:25:48Z",
+  "ultimo_push": "2026-11-25T19:35:13Z",
+  "tamano_kb": 362747
+ },
+ {
+  "repo": "HKUDS/nanobot",
+  "estrellas": 50323,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2026-02-01T07:16:15Z",
+  "ultimo_push": "2026-11-25T16:16:42Z",
+  "tamano_kb": 90101
+ },
+ {
+  "repo": "sickn33/agentic-awesome-skills",
+  "estrellas": 50322,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2026-01-14T17:48:09Z",
+  "ultimo_push": "2026-11-25T21:25:44Z",
+  "tamano_kb": 507194
+ },
+ {
+  "repo": "jgthms/bulma",
+  "estrellas": 50031,
+  "lenguaje": "CSS",
+  "rama": "main",
+  "creado": "2016-01-23T23:48:34Z",
+  "ultimo_push": "2026-11-24T01:29:23Z",
+  "tamano_kb": 117757
+ },
+ {
+  "repo": "bevyengine/bevy",
+  "estrellas": 50007,
+  "lenguaje": "Rust",
+  "rama": "main",
+  "creado": "2020-01-18T21:13:55Z",
+  "ultimo_push": "2026-11-25T21:49:16Z",
+  "tamano_kb": 183054
+ },
+ {
+  "repo": "bigskysoftware/htmx",
+  "estrellas": 49662,
+  "lenguaje": "JavaScript",
+  "rama": "master",
+  "creado": "2020-04-13T16:17:51Z",
+  "ultimo_push": "2026-11-20T20:13:14Z",
+  "tamano_kb": 141512
+ },
+ {
+  "repo": "akullpp/awesome-java",
+  "estrellas": 49641,
+  "lenguaje": "Ninguno",
+  "rama": "main",
+  "creado": "2014-07-09T10:12:43Z",
+  "ultimo_push": "2026-09-23T10:50:49Z",
+  "tamano_kb": 3401
+ },
+ {
+  "repo": "slidevjs/slidev",
+  "estrellas": 49636,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2021-04-24T01:25:23Z",
+  "ultimo_push": "2026-11-05T06:29:21Z",
+  "tamano_kb": 82177
+ },
+ {
+  "repo": "JuliaLang/julia",
+  "estrellas": 49303,
+  "lenguaje": "Julia",
+  "rama": "master",
+  "creado": "2011-04-21T07:01:50Z",
+  "ultimo_push": "2026-11-25T22:10:40Z",
+  "tamano_kb": 401784
+ },
+ {
+  "repo": "DeusData/codebase-memory-mcp",
+  "estrellas": 49166,
+  "lenguaje": "C",
+  "rama": "main",
+  "creado": "2026-02-24T22:01:00Z",
+  "ultimo_push": "2026-11-23T17:36:27Z",
+  "tamano_kb": 383953
+ },
+ {
+  "repo": "pixijs/pixijs",
+  "estrellas": 48904,
+  "lenguaje": "TypeScript",
+  "rama": "dev",
+  "creado": "2013-01-21T22:40:50Z",
+  "ultimo_push": "2026-11-25T22:20:24Z",
+  "tamano_kb": 138473
+ },
+ {
+  "repo": "abhigyanpatwari/GitNexus",
+  "estrellas": 48821,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2025-08-02T23:20:31Z",
+  "ultimo_push": "2026-11-25T20:30:03Z",
+  "tamano_kb": 137683
+ },
+ {
+  "repo": "iamkun/dayjs",
+  "estrellas": 48640,
+  "lenguaje": "JavaScript",
+  "rama": "dev",
+  "creado": "2018-04-10T09:26:44Z",
+  "ultimo_push": "2026-11-06T08:47:24Z",
+  "tamano_kb": 5794
+ },
+ {
+  "repo": "jeecgboot/JeecgBoot",
+  "estrellas": 48631,
+  "lenguaje": "Java",
+  "rama": "main",
+  "creado": "2018-11-26T10:40:00Z",
+  "ultimo_push": "2026-11-11T14:09:01Z",
+  "tamano_kb": 105472
+ },
+ {
+  "repo": "paperless-ngx/paperless-ngx",
+  "estrellas": 48624,
+  "lenguaje": "Python",
+  "rama": "dev",
+  "creado": "2022-02-12T21:56:52Z",
+  "ultimo_push": "2026-11-25T18:12:59Z",
+  "tamano_kb": 240382
+ },
+ {
+  "repo": "exo-explore/exo",
+  "estrellas": 48612,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2024-06-24T18:36:22Z",
+  "ultimo_push": "2026-11-06T22:00:57Z",
+  "tamano_kb": 43669
+ },
+ {
+  "repo": "type-challenges/type-challenges",
+  "estrellas": 48568,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2020-07-23T14:33:11Z",
+  "ultimo_push": "2026-10-26T04:40:30Z",
+  "tamano_kb": 3328
+ },
+ {
+  "repo": "usebruno/bruno",
+  "estrellas": 48563,
+  "lenguaje": "JavaScript",
+  "rama": "main",
+  "creado": "2022-09-27T20:51:45Z",
+  "ultimo_push": "2026-11-25T11:01:56Z",
+  "tamano_kb": 70088
+ },
+ {
+  "repo": "SimplifyJobs/Summer2027-Internships",
+  "estrellas": 48486,
+  "lenguaje": "Python",
+  "rama": "dev",
+  "creado": "2020-05-23T20:53:18Z",
+  "ultimo_push": "2026-11-25T22:02:11Z",
+  "tamano_kb": 5055291
+ },
+ {
+  "repo": "nvm-windows/nvm",
+  "estrellas": 48265,
+  "lenguaje": "Inno Setup",
+  "rama": "main",
+  "creado": "2014-09-20T16:37:28Z",
+  "ultimo_push": "2026-11-25T18:03:47Z",
+  "tamano_kb": 33593
+ },
+ {
+  "repo": "anthropics/claude-plugins-official",
+  "estrellas": 48216,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2025-11-20T18:36:20Z",
+  "ultimo_push": "2026-11-25T21:44:47Z",
+  "tamano_kb": 21181
+ },
+ {
+  "repo": "ReactiveX/RxJava",
+  "estrellas": 48148,
+  "lenguaje": "Java",
+  "rama": "4.x",
+  "creado": "2013-01-08T20:11:48Z",
+  "ultimo_push": "2026-11-25T15:53:24Z",
+  "tamano_kb": 181890
+ },
+ {
+  "repo": "Niko1221/Strata",
+  "estrellas": 48136,
+  "lenguaje": "C++",
+  "rama": "main",
+  "creado": "2026-09-24T16:40:20Z",
+  "ultimo_push": "2026-11-25T18:32:19Z",
+  "tamano_kb": 134639
+ },
+ {
+  "repo": "discourse/discourse",
+  "estrellas": 48112,
+  "lenguaje": "Ruby",
+  "rama": "main",
+  "creado": "2013-01-12T00:25:55Z",
+  "ultimo_push": "2026-11-25T22:21:49Z",
+  "tamano_kb": 1295985
+ },
+ {
+  "repo": "zhayujie/CowAgent",
+  "estrellas": 48075,
+  "lenguaje": "Python",
+  "rama": "master",
+  "creado": "2022-08-07T08:33:41Z",
+  "ultimo_push": "2026-11-25T12:43:29Z",
+  "tamano_kb": 26159
+ },
+ {
+  "repo": "gogs/gogs",
+  "estrellas": 47998,
+  "lenguaje": "Go",
+  "rama": "main",
+  "creado": "2014-02-12T01:57:08Z",
+  "ultimo_push": "2026-11-25T20:38:36Z",
+  "tamano_kb": 434714
+ },
+ {
+  "repo": "acmesh-official/acme.sh",
+  "estrellas": 47987,
+  "lenguaje": "Shell",
+  "rama": "master",
+  "creado": "2015-12-26T12:56:33Z",
+  "ultimo_push": "2026-11-19T04:03:07Z",
+  "tamano_kb": 8207
+ },
+ {
+  "repo": "moment/moment",
+  "estrellas": 47868,
+  "lenguaje": "JavaScript",
+  "rama": "develop",
+  "creado": "2011-03-01T02:46:06Z",
+  "ultimo_push": "2026-10-08T16:26:56Z",
+  "tamano_kb": 23264
+ },
+ {
+  "repo": "prisma/orm",
+  "estrellas": 47770,
+  "lenguaje": "TypeScript",
+  "rama": "main",
+  "creado": "2019-06-20T13:33:47Z",
+  "ultimo_push": "2026-11-25T20:14:10Z",
+  "tamano_kb": 316160
+ },
+ {
+  "repo": "oobabooga/textgen",
+  "estrellas": 47748,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2022-12-21T04:17:37Z",
+  "ultimo_push": "2026-08-17T17:38:16Z",
+  "tamano_kb": 32098
+ },
+ {
+  "repo": "apache/airflow",
+  "estrellas": 47672,
+  "lenguaje": "Python",
+  "rama": "main",
+  "creado": "2015-04-13T18:04:58Z",
+  "ultimo_push": "2026-11-25T21:39:05Z",
+  "tamano_kb": 832976
+ },
+ {
+  "repo": "omacom/omarchy",
+  "estrellas": 47601,
+  "lenguaje": "Shell",
+  "rama": "quattro",
+  "creado": "2025-06-01T07:26:22Z",
+  "ultimo_push": "2026-11-25T22:21:31Z",
+  "tamano_kb": 1293066
+ }
+]

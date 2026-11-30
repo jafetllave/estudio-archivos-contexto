@@ -1,0 +1,320 @@
+{
+ "N": 500,
+ "repos_con_archivo": 252,
+ "pct_adopcion": 50.4,
+ "archivos": 414,
+ "por_formato": [
+  [
+   "AGENTS.md",
+   225
+  ],
+  [
+   "CLAUDE.md",
+   118
+  ],
+  [
+   "copilot-instructions.md",
+   49
+  ],
+  [
+   "GEMINI.md",
+   16
+  ],
+  [
+   ".cursorrules",
+   4
+  ],
+  [
+   ".windsurfrules",
+   2
+  ]
+ ],
+ "formatos_por_repo": [
+  [
+   1,
+   127
+  ],
+  [
+   2,
+   95
+  ],
+  [
+   3,
+   23
+  ],
+  [
+   4,
+   7
+  ]
+ ],
+ "symlinks": 70,
+ "agents_y_claude": 102,
+ "adopcion_lenguaje": [
+  [
+   "Python",
+   128,
+   59
+  ],
+  [
+   "TypeScript",
+   97,
+   70
+  ],
+  [
+   "JavaScript",
+   50,
+   19
+  ],
+  [
+   "Go",
+   35,
+   27
+  ],
+  [
+   "Rust",
+   35,
+   20
+  ],
+  [
+   "Ninguno",
+   32,
+   1
+  ],
+  [
+   "C++",
+   18,
+   11
+  ],
+  [
+   "Shell",
+   15,
+   8
+  ]
+ ],
+ "adopcion_tercil": [
+  [
+   90829,
+   565529,
+   166,
+   96
+  ],
+  [
+   62632,
+   90765,
+   167,
+   81
+  ],
+  [
+   47601,
+   62326,
+   167,
+   75
+  ]
+ ],
+ "archivos_reales": 344,
+ "lineas_mediana": 89.5,
+ "lineas_p25_p75": [
+  29,
+  192
+ ],
+ "lineas_max": 1562,
+ "secciones_mediana": 9.0,
+ "sin_encabezados": 22,
+ "total_secciones": 3968,
+ "confianza": [
+  [
+   "baja",
+   2152
+  ],
+  [
+   "alta",
+   1557
+  ],
+  [
+   "media",
+   259
+  ]
+ ],
+ "presencia_categoria": [
+  [
+   "Compilación y ejecución",
+   209,
+   60.8
+  ],
+  [
+   "Flujo Git y PR",
+   203,
+   59.0
+  ],
+  [
+   "Pruebas",
+   199,
+   57.8
+  ],
+  [
+   "Arquitectura y estructura",
+   196,
+   57.0
+  ],
+  [
+   "Estilo y convenciones",
+   194,
+   56.4
+  ],
+  [
+   "Otro",
+   179,
+   52.0
+  ],
+  [
+   "Restricciones y seguridad",
+   175,
+   50.9
+  ],
+  [
+   "Documentación",
+   135,
+   39.2
+  ],
+  [
+   "Descripción del proyecto",
+   129,
+   37.5
+  ],
+  [
+   "Herramientas y dependencias",
+   113,
+   32.8
+  ]
+ ],
+ "pct_prohibitivo": 80.8,
+ "pct_prescriptivo": 82.6,
+ "creados_antes_2025": 0,
+ "creados_en_ventana": 339,
+ "commits_por_formato_mediana": {
+  "AGENTS.md": 11,
+  "copilot-instructions.md": 3,
+  "CLAUDE.md": 9.0,
+  "GEMINI.md": 1.5,
+  ".cursorrules": 1,
+  ".windsurfrules": 1.5
+ },
+ "crecimiento_mediano": 1.11,
+ "pct_con_10_o_mas": 44.8,
+ "dias_hasta_ultimo_cambio_mediana": 23,
+ "archivos_con_historial": 339,
+ "commits_total": 9351,
+ "commits_mediana": 8,
+ "commits_max": 644,
+ "pct_un_solo_commit": 15.6,
+ "edad_mediana_dias": 255,
+ "dias_entre_mediana": 0.9,
+ "pct_cambios_mismo_dia": 52.3,
+ "pct_cambios_semana": 81.7,
+ "repos_fallidos_historial": 4,
+ "tipos_cambio": [
+  [
+   "Ampliación",
+   4060
+  ],
+  [
+   "Modificación",
+   3976
+  ],
+  [
+   "Reducción",
+   543
+  ],
+  [
+   "Fusión u otro",
+   433
+  ],
+  [
+   "Creación",
+   339
+  ]
+ ],
+ "pct_commits_agente": 1.5,
+ "creacion_por_mes": [
+  [
+   "2025-01",
+   1
+  ],
+  [
+   "2025-05",
+   8
+  ],
+  [
+   "2025-06",
+   7
+  ],
+  [
+   "2025-07",
+   6
+  ],
+  [
+   "2025-08",
+   5
+  ],
+  [
+   "2025-09",
+   12
+  ],
+  [
+   "2025-10",
+   16
+  ],
+  [
+   "2025-11",
+   18
+  ],
+  [
+   "2025-12",
+   16
+  ],
+  [
+   "2026-01",
+   23
+  ],
+  [
+   "2026-02",
+   37
+  ],
+  [
+   "2026-03",
+   40
+  ],
+  [
+   "2026-04",
+   30
+  ],
+  [
+   "2026-05",
+   20
+  ],
+  [
+   "2026-06",
+   25
+  ],
+  [
+   "2026-07",
+   14
+  ],
+  [
+   "2026-08",
+   27
+  ],
+  [
+   "2026-09",
+   14
+  ],
+  [
+   "2026-10",
+   12
+  ],
+  [
+   "2026-11",
+   8
+  ]
+ ]
+}

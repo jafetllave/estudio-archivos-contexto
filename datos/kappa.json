@@ -1,0 +1,52 @@
+{
+ "semilla": 42,
+ "tamano_muestra": 100,
+ "kappa": 0.419,
+ "acuerdo_observado": 0.49,
+ "desacuerdos": 51,
+ "acuerdo_por_confianza": {
+  "baja": [
+   53,
+   0.49
+  ],
+  "alta": [
+   40,
+   0.5
+  ],
+  "media": [
+   7,
+   0.43
+  ]
+ },
+ "kappa_todas_las_secciones": 0.47,
+ "secciones_totales": 3968,
+ "pares_desacuerdo_frecuentes": [
+  [
+   "Compilación y ejecución / Arquitectura y estructura",
+   5
+  ],
+  [
+   "Arquitectura y estructura / Pruebas",
+   3
+  ],
+  [
+   "Flujo Git y PR / Arquitectura y estructura",
+   3
+  ],
+  [
+   "Arquitectura y estructura / Otro",
+   3
+  ],
+  [
+   "Otro / Arquitectura y estructura",
+   2
+  ]
+ ],
+ "auditoria_autor": {
+  "revisadas": 51,
+  "a_favor_titulos": 30,
+  "a_favor_cuerpo": 21,
+  "otra_categoria": 0,
+  "sin_revisar": 0
+ }
+}
